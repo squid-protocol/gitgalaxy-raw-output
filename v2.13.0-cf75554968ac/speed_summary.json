@@ -1,0 +1,6018 @@
+{
+  "log_file": "batch_scan_master_20261213_110403.log",
+  "run_date": "2026-12-13",
+  "total_repos": 764,
+  "total_loc": 283329000,
+  "total_time_s": 14546.57,
+  "avg_rate_loc_s": 19477,
+  "failed_repos": 0,
+  "slow_files": [
+    {
+      "repo": "illumos-gate",
+      "file": "usr/src/uts/common/io/bnxe/577xx/drivers/common/lm/fw/57712_init_values.c",
+      "seconds": 12.49
+    },
+    {
+      "repo": "illumos-gate",
+      "file": "usr/src/test/util-tests/tests/demangle/llvm-stdcxxabi.c",
+      "seconds": 17.86
+    },
+    {
+      "repo": "illumos-gate",
+      "file": "usr/src/uts/common/io/qede/579xx/hsi/hw/reg_addr_ah_compile15.h",
+      "seconds": 31.38
+    },
+    {
+      "repo": "PowerToys",
+      "file": "src/common/CalculatorEngineCommon/exprtk.hpp",
+      "seconds": 15.26
+    },
+    {
+      "repo": "bun",
+      "file": "test/js/bun/css/files/bulma.css",
+      "seconds": 16.43
+    },
+    {
+      "repo": "bun",
+      "file": "bench/react-hello-world/react-hello-world.node.js",
+      "seconds": 17.71
+    },
+    {
+      "repo": "Much-Assembly-Required",
+      "file": "Server/src/main/resources/static/js/phaser.js",
+      "seconds": 16.67
+    },
+    {
+      "repo": "capstone",
+      "file": "arch/X86/X86MappingInsnOp.inc",
+      "seconds": 10.35
+    },
+    {
+      "repo": "capstone",
+      "file": "arch/X86/X86GenAsmWriter.inc",
+      "seconds": 10.67
+    },
+    {
+      "repo": "capstone",
+      "file": "arch/X86/X86MappingInsn.inc",
+      "seconds": 13.94
+    },
+    {
+      "repo": "capstone",
+      "file": "arch/X86/X86GenDisassemblerTables2.inc",
+      "seconds": 16.03
+    },
+    {
+      "repo": "capstone",
+      "file": "arch/X86/X86GenDisassemblerTables.inc",
+      "seconds": 37.4
+    },
+    {
+      "repo": "cosmopolitan",
+      "file": "dsp/audio/cosmoaudio/miniaudio.h",
+      "seconds": 12.49
+    },
+    {
+      "repo": "biopython",
+      "file": "Tests/test_Align_tabular.py",
+      "seconds": 12.52
+    },
+    {
+      "repo": "pypy",
+      "file": "rpython/rlib/unicodedata/unicodedb_3_2_0.py",
+      "seconds": 10.63
+    },
+    {
+      "repo": "actix-web",
+      "file": "actix-web/examples/introspection.rs",
+      "seconds": 10.48
+    },
+    {
+      "repo": "bevy",
+      "file": "crates/bevy_reflect/derive/src/impls/enums.rs",
+      "seconds": 10.11
+    },
+    {
+      "repo": "bevy",
+      "file": "crates/bevy_ui/src/layout/mod.rs",
+      "seconds": 17.05
+    },
+    {
+      "repo": "deno",
+      "file": "cli/tsc/dts/lib.dom.d.ts",
+      "seconds": 10.36
+    },
+    {
+      "repo": "deno",
+      "file": "tests/registry/npm/@types/node/registry.json",
+      "seconds": 29.01
+    },
+    {
+      "repo": "deno",
+      "file": "libs/config/workspace/mod.rs",
+      "seconds": 29.06
+    },
+    {
+      "repo": "deno",
+      "file": "cli/standalone/virtual_fs.rs",
+      "seconds": 12.92
+    },
+    {
+      "repo": "deno",
+      "file": "libs/eszip/v2.rs",
+      "seconds": 35.76
+    },
+    {
+      "repo": "deno",
+      "file": "libs/lockfile/printer.rs",
+      "seconds": 17.53
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_borrowck/src/diagnostics/conflict_errors.rs",
+      "seconds": 12.4
+    },
+    {
+      "repo": "rust",
+      "file": "library/stdarch/crates/core_arch/src/x86/avx512f.rs",
+      "seconds": 20.53
+    },
+    {
+      "repo": "rust",
+      "file": "src/librustdoc/html/render/search_index.rs",
+      "seconds": 12.33
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_hir_analysis/src/hir_ty_lowering/mod.rs",
+      "seconds": 21.21
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_borrowck/src/diagnostics/mutability_errors.rs",
+      "seconds": 12.47
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/clippy/clippy_utils/src/lib.rs",
+      "seconds": 32.61
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/rust-analyzer/crates/hir-ty/src/mir/eval.rs",
+      "seconds": 32.86
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_parse/src/parser/pat.rs",
+      "seconds": 13.23
+    },
+    {
+      "repo": "rust",
+      "file": "library/core/src/time.rs",
+      "seconds": 14.69
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_hir_typeck/src/upvar.rs",
+      "seconds": 41.93
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/rustfmt/src/imports.rs",
+      "seconds": 15.46
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/rust-analyzer/crates/hir-ty/src/lower/path.rs",
+      "seconds": 25.94
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_hir_analysis/src/check/region.rs",
+      "seconds": 10.36
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_middle/src/ty/layout.rs",
+      "seconds": 29.98
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/clippy/clippy_utils/src/visitors.rs",
+      "seconds": 10.85
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/clippy/clippy_utils/src/check_proc_macro.rs",
+      "seconds": 14.12
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/rust-analyzer/xtask/src/codegen/lints.rs",
+      "seconds": 17.71
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_middle/src/lint.rs",
+      "seconds": 22.47
+    },
+    {
+      "repo": "rust",
+      "file": "library/std/src/sys/pal/unix/mod.rs",
+      "seconds": 10.95
+    },
+    {
+      "repo": "rust",
+      "file": "src/tools/clippy/clippy_utils/src/eager_or_lazy.rs",
+      "seconds": 35.08
+    },
+    {
+      "repo": "rust",
+      "file": "compiler/rustc_ty_utils/src/layout/invariant.rs",
+      "seconds": 41.47
+    },
+    {
+      "repo": "rust-analyzer",
+      "file": "crates/hir-ty/src/lower/path.rs",
+      "seconds": 19.39
+    },
+    {
+      "repo": "rust-analyzer",
+      "file": "xtask/src/codegen/lints.rs",
+      "seconds": 11.31
+    },
+    {
+      "repo": "rust-analyzer",
+      "file": "crates/hir-ty/src/mir/eval.rs",
+      "seconds": 26.75
+    },
+    {
+      "repo": "substrate",
+      "file": "frame/support/procedural/src/benchmark.rs",
+      "seconds": 14.12
+    },
+    {
+      "repo": "substrate",
+      "file": "client/rpc/src/state/tests.rs",
+      "seconds": 13.09
+    },
+    {
+      "repo": "wasmtime",
+      "file": "benches/call.rs",
+      "seconds": 22.89
+    },
+    {
+      "repo": "wasmtime",
+      "file": "crates/cache/src/worker.rs",
+      "seconds": 23.73
+    },
+    {
+      "repo": "wgpu",
+      "file": "player/src/bin/play.rs",
+      "seconds": 10.01
+    },
+    {
+      "repo": "Babylon.js",
+      "file": "packages/tools/playground/public/textures/PBR_PACK_1_texurePackage.json",
+      "seconds": 15.39
+    },
+    {
+      "repo": "TypeScript",
+      "file": "src/lib/dom.generated.d.ts",
+      "seconds": 13.47
+    },
+    {
+      "repo": "TypeScript",
+      "file": "src/compiler/checker.ts",
+      "seconds": 28.06
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbopack-ecmascript/tests/benches/app-page-turbo.runtime.prod.js",
+      "seconds": 12.95
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbo-tasks-macros/src/derive/task_storage_macro.rs",
+      "seconds": 11.79
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbo-tasks-backend/src/backend/mod.rs",
+      "seconds": 17.71
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbopack-core/src/resolve/pattern.rs",
+      "seconds": 22.87
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbopack-core/src/module_graph/mod.rs",
+      "seconds": 18.08
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbopack-core/src/source_map/mod.rs",
+      "seconds": 18.74
+    },
+    {
+      "repo": "next.js",
+      "file": "turbopack/crates/turbopack/src/module_options/rule_condition.rs",
+      "seconds": 24.51
+    },
+    {
+      "repo": "nx",
+      "file": "packages/nx/src/plugins/js/lock-file/__fixtures__/resolutions-and-patches/yarn.lock.ts",
+      "seconds": 16.39
+    },
+    {
+      "repo": "storybook",
+      "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+      "seconds": 16.17
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/benches-full/victory.js",
+      "seconds": 19.08
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/benches/full/victory.js",
+      "seconds": 19.23
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/syncfusion/933-e9f9a6bf671b96fc/input.js",
+      "seconds": 19.48
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/33265/static/chunks/d6e1aeb5-38a8d7ae57119c23/input.js",
+      "seconds": 21.79
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/syncfusion/933-e9f9a6bf671b96fc/output.js",
+      "seconds": 22.73
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/react-pdf-renderer/input.js",
+      "seconds": 26.46
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_css_visit/src/generated.rs",
+      "seconds": 27.52
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/benches-full/echarts.js",
+      "seconds": 32.38
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/wrap-contracts/input.js",
+      "seconds": 13.29
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/react-pdf-renderer/output.js",
+      "seconds": 12.37
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/issues/2257/full/input.js",
+      "seconds": 16.99
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/next/wrap-contracts/output.js",
+      "seconds": 17.17
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/benches/full/three.js",
+      "seconds": 11.5
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_visit/src/generated.rs",
+      "seconds": 39.91
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/benches-full/three.js",
+      "seconds": 10.41
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/benches/full/echarts.js",
+      "seconds": 42.99
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_parser/benches/files/three-0.138.3.js",
+      "seconds": 11.16
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_es_parser/benches/files/three-0.138.3.js",
+      "seconds": 11.16
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_parser/benches/files/cal.com.tsx",
+      "seconds": 10.59
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_minifier/tests/fixture/issues/2257/full/output.js",
+      "seconds": 10.81
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_html_parser/src/parser/mod.rs",
+      "seconds": 18.15
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_utils/src/lib.rs",
+      "seconds": 11.5
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_compat_es2015/src/classes/mod.rs",
+      "seconds": 11.39
+    },
+    {
+      "repo": "swc",
+      "file": "crates/swc_ecma_transforms_proposal/src/decorators/legacy/metadata.rs",
+      "seconds": 35.89
+    },
+    {
+      "repo": "canvas-lms",
+      "file": "public/images/block_editor/templates/onlineEDU.svg",
+      "seconds": 23.28
+    },
+    {
+      "repo": "material-ui",
+      "file": "packages/mui-icons-material/lib/index.js",
+      "seconds": 14.75
+    },
+    {
+      "repo": "moment",
+      "file": "min/tests.js",
+      "seconds": 33.87
+    },
+    {
+      "repo": "zig",
+      "file": "lib/include/arm_neon.h",
+      "seconds": 16.42
+    },
+    {
+      "repo": "zig",
+      "file": "lib/compiler_rt/udivmodti4_test.zig",
+      "seconds": 17.08
+    },
+    {
+      "repo": "effect",
+      "file": "packages/ai/openai/src/Generated.ts",
+      "seconds": 14.79
+    },
+    {
+      "repo": "exiftool",
+      "file": "lib/Image/ExifTool/TagNames.pod",
+      "seconds": 10.96
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "sys/crypto/openssl/amd64/aes-gcm-avx512.S",
+      "seconds": 10.04
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "sys/dev/bnxt/bnxt_en/hsi_struct_def.h",
+      "seconds": 10.22
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "sys/dev/bxe/57712_init_values.c",
+      "seconds": 10.71
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "contrib/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp",
+      "seconds": 10.75
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "share/misc/pci_vendors",
+      "seconds": 12.07
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "crypto/openssl/test/recipes/30-test_evp_data/evppkey_ml_dsa_siggen.txt",
+      "seconds": 14.6
+    },
+    {
+      "repo": "freebsd-src",
+      "file": "contrib/bsnmp/tests/catch.hpp",
+      "seconds": 10.75
+    },
+    {
+      "repo": "kotlin",
+      "file": "libraries/stdlib/common/src/generated/_UArrays.kt",
+      "seconds": 24.26
+    },
+    {
+      "repo": "@node-red_editor-client",
+      "file": "package/public/red/red.js",
+      "seconds": 18.05
+    },
+    {
+      "repo": "google-cloud-aiplatform",
+      "file": "google_cloud_aiplatform-1.145.0/tests/unit/gapic/aiplatform_v1/test_metadata_service.py",
+      "seconds": 11.29
+    },
+    {
+      "repo": "google-cloud-aiplatform",
+      "file": "google_cloud_aiplatform-1.145.0/tests/unit/gapic/aiplatform_v1beta1/test_tensorboard_service.py",
+      "seconds": 11.5
+    },
+    {
+      "repo": "google-cloud-aiplatform",
+      "file": "google_cloud_aiplatform-1.145.0/tests/unit/gapic/aiplatform_v1/test_tensorboard_service.py",
+      "seconds": 11.79
+    },
+    {
+      "repo": "google-cloud-aiplatform",
+      "file": "google_cloud_aiplatform-1.145.0/tests/unit/gapic/aiplatform_v1beta1/test_metadata_service.py",
+      "seconds": 12.0
+    },
+    {
+      "repo": "google-cloud-aiplatform",
+      "file": "google_cloud_aiplatform-1.145.0/tests/unit/gapic/aiplatform_v1/test_job_service.py",
+      "seconds": 13.69
+    },
+    {
+      "repo": "google-cloud-aiplatform",
+      "file": "google_cloud_aiplatform-1.145.0/tests/unit/gapic/aiplatform_v1beta1/test_job_service.py",
+      "seconds": 14.98
+    },
+    {
+      "repo": "orjson",
+      "file": "orjson-3.11.8/include/cargo/cc-1.2.58/src/tool.rs",
+      "seconds": 11.63
+    },
+    {
+      "repo": "orjson",
+      "file": "orjson-3.11.8/include/cargo/serde_derive-1.0.228/src/bound.rs",
+      "seconds": 10.71
+    },
+    {
+      "repo": "ruff",
+      "file": "ruff-0.15.9/crates/ruff_formatter/src/format_element/document.rs",
+      "seconds": 12.14
+    },
+    {
+      "repo": "ruff",
+      "file": "ruff-0.15.9/crates/ruff_python_formatter/src/expression/binary_like.rs",
+      "seconds": 24.46
+    },
+    {
+      "repo": "scipy",
+      "file": "scipy-1.17.1/subprojects/highs/extern/catch.hpp",
+      "seconds": 10.36
+    },
+    {
+      "repo": "roslyn",
+      "file": "src/Compilers/CSharp/Test/Emit3/Semantics/ExtensionTests.cs",
+      "seconds": 13.55
+    },
+    {
+      "repo": "roslyn",
+      "file": "src/Compilers/CSharp/Test/Emit3/Semantics/CollectionExpressionTests.cs",
+      "seconds": 15.0
+    },
+    {
+      "repo": "roslyn",
+      "file": "src/Compilers/CSharp/Test/Symbol/Symbols/DefaultInterfaceImplementationTests.cs",
+      "seconds": 17.0
+    },
+    {
+      "repo": "runtime",
+      "file": "src/libraries/System.Security.Cryptography.Xml/tests/EncryptedXmlSample4.xml",
+      "seconds": 11.77
+    },
+    {
+      "repo": "runtime",
+      "file": "src/tests/JIT/jit64/opt/cse/HugeField2.cs",
+      "seconds": 15.09
+    },
+    {
+      "repo": "runtime",
+      "file": "src/tests/JIT/jit64/opt/cse/HugeField1.cs",
+      "seconds": 16.49
+    },
+    {
+      "repo": "runtime",
+      "file": "src/libraries/Common/tests/System/Xml/XPath/FuncLocation/PathAxeCombinationsTests.cs",
+      "seconds": 16.86
+    },
+    {
+      "repo": "runtime",
+      "file": "src/libraries/System.Runtime.Intrinsics/ref/System.Runtime.Intrinsics.cs",
+      "seconds": 19.56
+    },
+    {
+      "repo": "runtime",
+      "file": "src/tests/Common/GenerateHWIntrinsicTests/GenerateHWIntrinsicTests_X86.cs",
+      "seconds": 21.25
+    },
+    {
+      "repo": "runtime",
+      "file": "src/tests/JIT/jit64/opt/cse/hugeSimpleExpr1.cs",
+      "seconds": 31.3
+    },
+    {
+      "repo": "runtime",
+      "file": "src/tests/JIT/jit64/opt/cse/HugeArray1.cs",
+      "seconds": 31.36
+    },
+    {
+      "repo": "runtime",
+      "file": "src/libraries/System.Runtime/ref/System.Runtime.cs",
+      "seconds": 26.77
+    },
+    {
+      "repo": "runtime",
+      "file": "src/coreclr/jit/gentree.cpp",
+      "seconds": 15.85
+    },
+    {
+      "repo": "sdk",
+      "file": "pkg/analyzer/test/src/dart/analysis/driver_test.dart",
+      "seconds": 13.55
+    },
+    {
+      "repo": "sdk",
+      "file": "runtime/vm/object.cc",
+      "seconds": 34.57
+    }
+  ],
+  "typosquat_hits": 16,
+  "typosquat_repos": 13,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "Apollo-11",
+      "loc": 142144,
+      "rate": 81921,
+      "time": 1.74
+    },
+    {
+      "rank": 2,
+      "repo": "gnucobol",
+      "loc": 280278,
+      "rate": 65860,
+      "time": 4.26
+    },
+    {
+      "rank": 3,
+      "repo": "temp_jcl_out",
+      "loc": 29156,
+      "rate": 65013,
+      "time": 0.45
+    },
+    {
+      "rank": 4,
+      "repo": "MS-DOS",
+      "loc": 519638,
+      "rate": 59417,
+      "time": 8.75
+    },
+    {
+      "rank": 5,
+      "repo": "normal_doomgeneric",
+      "loc": 67450,
+      "rate": 57050,
+      "time": 1.18
+    },
+    {
+      "rank": 6,
+      "repo": "wrf-fortran",
+      "loc": 1791743,
+      "rate": 56549,
+      "time": 31.68
+    },
+    {
+      "rank": 7,
+      "repo": "botocore",
+      "loc": 542236,
+      "rate": 56548,
+      "time": 9.59
+    },
+    {
+      "rank": 8,
+      "repo": "jsonschema",
+      "loc": 86112,
+      "rate": 56484,
+      "time": 1.52
+    },
+    {
+      "rank": 9,
+      "repo": "abapGit",
+      "loc": 222234,
+      "rate": 55115,
+      "time": 4.03
+    },
+    {
+      "rank": 10,
+      "repo": "Mainframe",
+      "loc": 5363,
+      "rate": 54892,
+      "time": 0.1
+    },
+    {
+      "rank": 11,
+      "repo": "zls",
+      "loc": 68720,
+      "rate": 54812,
+      "time": 1.25
+    },
+    {
+      "rank": 12,
+      "repo": "fp-ts",
+      "loc": 157279,
+      "rate": 54571,
+      "time": 2.88
+    },
+    {
+      "rank": 13,
+      "repo": "elixir",
+      "loc": 332332,
+      "rate": 54506,
+      "time": 6.1
+    },
+    {
+      "rank": 14,
+      "repo": "ldb-ecm-raspberry-pi",
+      "loc": 169980,
+      "rate": 54476,
+      "time": 3.12
+    },
+    {
+      "rank": 15,
+      "repo": "illumos-gate",
+      "loc": 14852837,
+      "rate": 54257,
+      "time": 273.75
+    },
+    {
+      "rank": 16,
+      "repo": "cowboy",
+      "loc": 85143,
+      "rate": 54085,
+      "time": 1.57
+    },
+    {
+      "rank": 17,
+      "repo": "gnupg",
+      "loc": 458309,
+      "rate": 53530,
+      "time": 8.56
+    },
+    {
+      "rank": 18,
+      "repo": "janestreet-base",
+      "loc": 54191,
+      "rate": 52359,
+      "time": 1.03
+    },
+    {
+      "rank": 19,
+      "repo": "loony_ascii_doom",
+      "loc": 62087,
+      "rate": 52041,
+      "time": 1.19
+    },
+    {
+      "rank": 20,
+      "repo": "normal_rp2040_doom",
+      "loc": 306592,
+      "rate": 51665,
+      "time": 5.93
+    },
+    {
+      "rank": 21,
+      "repo": "hyperion",
+      "loc": 431811,
+      "rate": 51448,
+      "time": 8.39
+    },
+    {
+      "rank": 22,
+      "repo": "Alamofire",
+      "loc": 233523,
+      "rate": 51293,
+      "time": 4.55
+    },
+    {
+      "rank": 23,
+      "repo": "DOOM",
+      "loc": 55236,
+      "rate": 51060,
+      "time": 1.08
+    },
+    {
+      "rank": 24,
+      "repo": "DataFrames.jl",
+      "loc": 64447,
+      "rate": 50482,
+      "time": 1.28
+    },
+    {
+      "rank": 25,
+      "repo": "Carbon",
+      "loc": 331514,
+      "rate": 50363,
+      "time": 6.58
+    },
+    {
+      "rank": 26,
+      "repo": "original_doom",
+      "loc": 55236,
+      "rate": 50178,
+      "time": 1.1
+    },
+    {
+      "rank": 27,
+      "repo": "abap2xlsx",
+      "loc": 61090,
+      "rate": 50126,
+      "time": 1.22
+    },
+    {
+      "rank": 28,
+      "repo": "WordPress",
+      "loc": 895931,
+      "rate": 49949,
+      "time": 17.94
+    },
+    {
+      "rank": 29,
+      "repo": "esbuild",
+      "loc": 243539,
+      "rate": 49287,
+      "time": 4.94
+    },
+    {
+      "rank": 30,
+      "repo": "content",
+      "loc": 1451294,
+      "rate": 48501,
+      "time": 29.92
+    },
+    {
+      "rank": 31,
+      "repo": "eeglab",
+      "loc": 149801,
+      "rate": 48469,
+      "time": 3.09
+    },
+    {
+      "rank": 32,
+      "repo": "linux",
+      "loc": 29185556,
+      "rate": 48037,
+      "time": 607.56
+    },
+    {
+      "rank": 33,
+      "repo": "exiftool",
+      "loc": 610673,
+      "rate": 47645,
+      "time": 12.82
+    },
+    {
+      "rank": 34,
+      "repo": "linux-1.0",
+      "loc": 144085,
+      "rate": 47164,
+      "time": 3.05
+    },
+    {
+      "rank": 35,
+      "repo": "wordpress",
+      "loc": 895299,
+      "rate": 46416,
+      "time": 19.29
+    },
+    {
+      "rank": 36,
+      "repo": "cakephp",
+      "loc": 372384,
+      "rate": 46330,
+      "time": 8.04
+    },
+    {
+      "rank": 37,
+      "repo": "mach",
+      "loc": 70769,
+      "rate": 45393,
+      "time": 1.56
+    },
+    {
+      "rank": 38,
+      "repo": "solady",
+      "loc": 133925,
+      "rate": 45342,
+      "time": 2.95
+    },
+    {
+      "rank": 39,
+      "repo": "perl5",
+      "loc": 1582066,
+      "rate": 45338,
+      "time": 34.89
+    },
+    {
+      "rank": 40,
+      "repo": "darwin-xnu",
+      "loc": 1904066,
+      "rate": 44915,
+      "time": 42.39
+    },
+    {
+      "rank": 41,
+      "repo": "swift-argument-parser",
+      "loc": 46434,
+      "rate": 44897,
+      "time": 1.03
+    },
+    {
+      "rank": 42,
+      "repo": "CodeIgniter",
+      "loc": 75923,
+      "rate": 44568,
+      "time": 1.7
+    },
+    {
+      "rank": 43,
+      "repo": "redis",
+      "loc": 338075,
+      "rate": 44417,
+      "time": 7.61
+    },
+    {
+      "rank": 44,
+      "repo": "puppeteer",
+      "loc": 221513,
+      "rate": 44200,
+      "time": 5.01
+    },
+    {
+      "rank": 45,
+      "repo": "go",
+      "loc": 2037487,
+      "rate": 43829,
+      "time": 46.49
+    },
+    {
+      "rank": 46,
+      "repo": "prometheus",
+      "loc": 380878,
+      "rate": 43727,
+      "time": 8.71
+    },
+    {
+      "rank": 47,
+      "repo": "normal_esp32_doom",
+      "loc": 78941,
+      "rate": 43551,
+      "time": 1.81
+    },
+    {
+      "rank": 48,
+      "repo": "opensourcecobol4j",
+      "loc": 1667664,
+      "rate": 43365,
+      "time": 38.46
+    },
+    {
+      "rank": 49,
+      "repo": "reactos",
+      "loc": 7438121,
+      "rate": 43251,
+      "time": 171.98
+    },
+    {
+      "rank": 50,
+      "repo": "@types_node",
+      "loc": 49336,
+      "rate": 42882,
+      "time": 1.15
+    },
+    {
+      "rank": 51,
+      "repo": "dplyr",
+      "loc": 63243,
+      "rate": 42422,
+      "time": 1.49
+    },
+    {
+      "rank": 52,
+      "repo": "sqlite",
+      "loc": 497494,
+      "rate": 42211,
+      "time": 11.79
+    },
+    {
+      "rank": 53,
+      "repo": "yii2",
+      "loc": 212451,
+      "rate": 42060,
+      "time": 5.05
+    },
+    {
+      "rank": 54,
+      "repo": "bootstrap",
+      "loc": 71271,
+      "rate": 41692,
+      "time": 1.71
+    },
+    {
+      "rank": 55,
+      "repo": "freebsd-src",
+      "loc": 27723150,
+      "rate": 41579,
+      "time": 666.76
+    },
+    {
+      "rank": 56,
+      "repo": "docutils",
+      "loc": 132115,
+      "rate": 41295,
+      "time": 3.2
+    },
+    {
+      "rank": 57,
+      "repo": "racket",
+      "loc": 181119,
+      "rate": 40678,
+      "time": 4.45
+    },
+    {
+      "rank": 58,
+      "repo": "symfony",
+      "loc": 2031354,
+      "rate": 40394,
+      "time": 50.29
+    },
+    {
+      "rank": 59,
+      "repo": "phoenix",
+      "loc": 82343,
+      "rate": 40041,
+      "time": 2.06
+    },
+    {
+      "rank": 60,
+      "repo": "swift-nio",
+      "loc": 226829,
+      "rate": 39903,
+      "time": 5.68
+    },
+    {
+      "rank": 61,
+      "repo": "bugzilla",
+      "loc": 154920,
+      "rate": 39849,
+      "time": 3.89
+    },
+    {
+      "rank": 62,
+      "repo": "apex-recipes",
+      "loc": 44653,
+      "rate": 39637,
+      "time": 1.13
+    },
+    {
+      "rank": 63,
+      "repo": "sqitch",
+      "loc": 86465,
+      "rate": 39504,
+      "time": 2.19
+    },
+    {
+      "rank": 64,
+      "repo": "Zig",
+      "loc": 10244,
+      "rate": 39435,
+      "time": 0.26
+    },
+    {
+      "rank": 65,
+      "repo": "mediawiki",
+      "loc": 1654358,
+      "rate": 39211,
+      "time": 42.19
+    },
+    {
+      "rank": 66,
+      "repo": "curl",
+      "loc": 443069,
+      "rate": 39130,
+      "time": 11.32
+    },
+    {
+      "rank": 67,
+      "repo": "kubernetes",
+      "loc": 3410120,
+      "rate": 38890,
+      "time": 87.69
+    },
+    {
+      "rank": 68,
+      "repo": "fieldtrip",
+      "loc": 475674,
+      "rate": 38744,
+      "time": 12.28
+    },
+    {
+      "rank": 69,
+      "repo": "fflib-apex-common",
+      "loc": 11640,
+      "rate": 38520,
+      "time": 0.3
+    },
+    {
+      "rank": 70,
+      "repo": "laravel_core",
+      "loc": 537237,
+      "rate": 38354,
+      "time": 14.01
+    },
+    {
+      "rank": 71,
+      "repo": "azure-devops-node-api",
+      "loc": 56493,
+      "rate": 38256,
+      "time": 1.48
+    },
+    {
+      "rank": 72,
+      "repo": "terraform",
+      "loc": 663055,
+      "rate": 37446,
+      "time": 17.71
+    },
+    {
+      "rank": 73,
+      "repo": "http.zig",
+      "loc": 13192,
+      "rate": 37384,
+      "time": 0.35
+    },
+    {
+      "rank": 74,
+      "repo": "rlang",
+      "loc": 80817,
+      "rate": 37236,
+      "time": 2.17
+    },
+    {
+      "rank": 75,
+      "repo": "Perl-Critic",
+      "loc": 63337,
+      "rate": 37202,
+      "time": 1.7
+    },
+    {
+      "rank": 76,
+      "repo": "pandoc",
+      "loc": 238413,
+      "rate": 37014,
+      "time": 6.44
+    },
+    {
+      "rank": 77,
+      "repo": "crystal",
+      "loc": 504230,
+      "rate": 36824,
+      "time": 13.69
+    },
+    {
+      "rank": 78,
+      "repo": "lazygit",
+      "loc": 124265,
+      "rate": 36803,
+      "time": 3.38
+    },
+    {
+      "rank": 79,
+      "repo": "Dancer2",
+      "loc": 46858,
+      "rate": 36751,
+      "time": 1.28
+    },
+    {
+      "rank": 80,
+      "repo": "zig-okredis",
+      "loc": 9611,
+      "rate": 36639,
+      "time": 0.26
+    },
+    {
+      "rank": 81,
+      "repo": "spm12",
+      "loc": 411924,
+      "rate": 36408,
+      "time": 11.31
+    },
+    {
+      "rank": 82,
+      "repo": "Rex",
+      "loc": 61777,
+      "rate": 36361,
+      "time": 1.7
+    },
+    {
+      "rank": 83,
+      "repo": "numpy",
+      "loc": 1388287,
+      "rate": 35475,
+      "time": 39.13
+    },
+    {
+      "rank": 84,
+      "repo": "d3",
+      "loc": 20937,
+      "rate": 35393,
+      "time": 0.59
+    },
+    {
+      "rank": 85,
+      "repo": "giraffe",
+      "loc": 21585,
+      "rate": 35369,
+      "time": 0.61
+    },
+    {
+      "rank": 86,
+      "repo": "microzig",
+      "loc": 140260,
+      "rate": 35365,
+      "time": 3.97
+    },
+    {
+      "rank": 87,
+      "repo": "wtfpython",
+      "loc": 16019,
+      "rate": 35353,
+      "time": 0.45
+    },
+    {
+      "rank": 88,
+      "repo": "cpm65",
+      "loc": 57678,
+      "rate": 35293,
+      "time": 1.63
+    },
+    {
+      "rank": 89,
+      "repo": "cargo",
+      "loc": 420845,
+      "rate": 35267,
+      "time": 11.93
+    },
+    {
+      "rank": 90,
+      "repo": "biopython",
+      "loc": 614830,
+      "rate": 35185,
+      "time": 17.47
+    },
+    {
+      "rank": 91,
+      "repo": "ripgrep",
+      "loc": 63650,
+      "rate": 35182,
+      "time": 1.81
+    },
+    {
+      "rank": 92,
+      "repo": "monolog",
+      "loc": 30442,
+      "rate": 35112,
+      "time": 0.87
+    },
+    {
+      "rank": 93,
+      "repo": "cesium",
+      "loc": 917489,
+      "rate": 35022,
+      "time": 26.2
+    },
+    {
+      "rank": 94,
+      "repo": "micropython",
+      "loc": 701307,
+      "rate": 34990,
+      "time": 20.04
+    },
+    {
+      "rank": 95,
+      "repo": "excalidraw",
+      "loc": 229568,
+      "rate": 34847,
+      "time": 6.59
+    },
+    {
+      "rank": 96,
+      "repo": "moby",
+      "loc": 412024,
+      "rate": 34658,
+      "time": 11.89
+    },
+    {
+      "rank": 97,
+      "repo": "mojo",
+      "loc": 84762,
+      "rate": 34619,
+      "time": 2.45
+    },
+    {
+      "rank": 98,
+      "repo": "scipy",
+      "loc": 1570004,
+      "rate": 34459,
+      "time": 45.56
+    },
+    {
+      "rank": 99,
+      "repo": "cobrix",
+      "loc": 82808,
+      "rate": 34387,
+      "time": 2.41
+    },
+    {
+      "rank": 100,
+      "repo": "google-cloud-aiplatform",
+      "loc": 3234372,
+      "rate": 34119,
+      "time": 94.8
+    },
+    {
+      "rank": 101,
+      "repo": "scikit-learn",
+      "loc": 453555,
+      "rate": 34070,
+      "time": 13.31
+    },
+    {
+      "rank": 102,
+      "repo": "pyarrow",
+      "loc": 164799,
+      "rate": 33908,
+      "time": 4.86
+    },
+    {
+      "rank": 103,
+      "repo": "matplotlib",
+      "loc": 482843,
+      "rate": 33836,
+      "time": 14.27
+    },
+    {
+      "rank": 104,
+      "repo": "PowerShell",
+      "loc": 956095,
+      "rate": 33742,
+      "time": 28.34
+    },
+    {
+      "rank": 105,
+      "repo": "HolyLang",
+      "loc": 35001,
+      "rate": 33308,
+      "time": 1.05
+    },
+    {
+      "rank": 106,
+      "repo": "three.js",
+      "loc": 772374,
+      "rate": 33227,
+      "time": 23.25
+    },
+    {
+      "rank": 107,
+      "repo": "cpython",
+      "loc": 1993435,
+      "rate": 33221,
+      "time": 60.01
+    },
+    {
+      "rank": 108,
+      "repo": "arktype",
+      "loc": 90896,
+      "rate": 33174,
+      "time": 2.74
+    },
+    {
+      "rank": 109,
+      "repo": "python-simplebench",
+      "loc": 330469,
+      "rate": 33169,
+      "time": 9.96
+    },
+    {
+      "rank": 110,
+      "repo": "networkx",
+      "loc": 203446,
+      "rate": 33154,
+      "time": 6.14
+    },
+    {
+      "rank": 111,
+      "repo": "element",
+      "loc": 118217,
+      "rate": 33063,
+      "time": 3.58
+    },
+    {
+      "rank": 112,
+      "repo": "ghostty",
+      "loc": 321185,
+      "rate": 33003,
+      "time": 9.73
+    },
+    {
+      "rank": 113,
+      "repo": "mikro-orm",
+      "loc": 358251,
+      "rate": 32765,
+      "time": 10.93
+    },
+    {
+      "rank": 114,
+      "repo": "raspberrypi",
+      "loc": 69543,
+      "rate": 32746,
+      "time": 2.12
+    },
+    {
+      "rank": 115,
+      "repo": "zellij",
+      "loc": 274032,
+      "rate": 32614,
+      "time": 8.4
+    },
+    {
+      "rank": 116,
+      "repo": "trpc",
+      "loc": 149073,
+      "rate": 32555,
+      "time": 4.58
+    },
+    {
+      "rank": 117,
+      "repo": "zig",
+      "loc": 3089665,
+      "rate": 32445,
+      "time": 95.23
+    },
+    {
+      "rank": 118,
+      "repo": "react-router",
+      "loc": 214121,
+      "rate": 32394,
+      "time": 6.61
+    },
+    {
+      "rank": 119,
+      "repo": "solana",
+      "loc": 644009,
+      "rate": 32291,
+      "time": 19.94
+    },
+    {
+      "rank": 120,
+      "repo": "openzeppelin-contracts",
+      "loc": 96843,
+      "rate": 32266,
+      "time": 3.0
+    },
+    {
+      "rank": 121,
+      "repo": "terraform-aws-vpc",
+      "loc": 17166,
+      "rate": 32251,
+      "time": 0.53
+    },
+    {
+      "rank": 122,
+      "repo": "rapidfuzz",
+      "loc": 237628,
+      "rate": 32003,
+      "time": 7.43
+    },
+    {
+      "rank": 123,
+      "repo": "express",
+      "loc": 26556,
+      "rate": 31865,
+      "time": 0.83
+    },
+    {
+      "rank": 124,
+      "repo": "bog",
+      "loc": 15591,
+      "rate": 31765,
+      "time": 0.49
+    },
+    {
+      "rank": 125,
+      "repo": "Python",
+      "loc": 128720,
+      "rate": 31680,
+      "time": 4.06
+    },
+    {
+      "rank": 126,
+      "repo": "haiku",
+      "loc": 4076411,
+      "rate": 31587,
+      "time": 129.05
+    },
+    {
+      "rank": 127,
+      "repo": "effect",
+      "loc": 622150,
+      "rate": 31494,
+      "time": 19.75
+    },
+    {
+      "rank": 128,
+      "repo": "react",
+      "loc": 860693,
+      "rate": 31397,
+      "time": 27.41
+    },
+    {
+      "rank": 129,
+      "repo": "fpm",
+      "loc": 56639,
+      "rate": 31326,
+      "time": 1.81
+    },
+    {
+      "rank": 130,
+      "repo": "flutter",
+      "loc": 2925199,
+      "rate": 31219,
+      "time": 93.7
+    },
+    {
+      "rank": 131,
+      "repo": "Chart.js",
+      "loc": 99118,
+      "rate": 31213,
+      "time": 3.18
+    },
+    {
+      "rank": 132,
+      "repo": "pytest",
+      "loc": 108276,
+      "rate": 31158,
+      "time": 3.48
+    },
+    {
+      "rank": 133,
+      "repo": "twisted",
+      "loc": 401974,
+      "rate": 31148,
+      "time": 12.91
+    },
+    {
+      "rank": 134,
+      "repo": "bun",
+      "loc": 2037555,
+      "rate": 31146,
+      "time": 65.42
+    },
+    {
+      "rank": 135,
+      "repo": "ChrysaLisp",
+      "loc": 63279,
+      "rate": 31130,
+      "time": 2.03
+    },
+    {
+      "rank": 136,
+      "repo": "Rocket.Chat",
+      "loc": 331970,
+      "rate": 30963,
+      "time": 10.72
+    },
+    {
+      "rank": 137,
+      "repo": "FlameGraph",
+      "loc": 35189,
+      "rate": 30819,
+      "time": 1.14
+    },
+    {
+      "rank": 138,
+      "repo": "scapy",
+      "loc": 231613,
+      "rate": 30815,
+      "time": 7.52
+    },
+    {
+      "rank": 139,
+      "repo": "magento2",
+      "loc": 4102882,
+      "rate": 30694,
+      "time": 133.67
+    },
+    {
+      "rank": 140,
+      "repo": "abap-cleaner",
+      "loc": 152557,
+      "rate": 30600,
+      "time": 4.99
+    },
+    {
+      "rank": 141,
+      "repo": "zod",
+      "loc": 92166,
+      "rate": 30597,
+      "time": 3.01
+    },
+    {
+      "rank": 142,
+      "repo": "catalyst-runtime",
+      "loc": 46746,
+      "rate": 30459,
+      "time": 1.53
+    },
+    {
+      "rank": 143,
+      "repo": "spamassassin",
+      "loc": 169152,
+      "rate": 30388,
+      "time": 5.57
+    },
+    {
+      "rank": 144,
+      "repo": "pandas",
+      "loc": 737087,
+      "rate": 30374,
+      "time": 24.27
+    },
+    {
+      "rank": 145,
+      "repo": "tokio",
+      "loc": 179417,
+      "rate": 30146,
+      "time": 5.95
+    },
+    {
+      "rank": 146,
+      "repo": "vyre",
+      "loc": 968847,
+      "rate": 29993,
+      "time": 32.3
+    },
+    {
+      "rank": 147,
+      "repo": "pyqtgraph",
+      "loc": 99898,
+      "rate": 29845,
+      "time": 3.35
+    },
+    {
+      "rank": 148,
+      "repo": "google-genai",
+      "loc": 66030,
+      "rate": 29786,
+      "time": 2.22
+    },
+    {
+      "rank": 149,
+      "repo": "sympy",
+      "loc": 760586,
+      "rate": 29732,
+      "time": 25.58
+    },
+    {
+      "rank": 150,
+      "repo": "google-cloud-storage",
+      "loc": 99699,
+      "rate": 29530,
+      "time": 3.38
+    },
+    {
+      "rank": 151,
+      "repo": "ranch",
+      "loc": 21620,
+      "rate": 29480,
+      "time": 0.73
+    },
+    {
+      "rank": 152,
+      "repo": "openclaw-typescript",
+      "loc": 1153848,
+      "rate": 29262,
+      "time": 39.43
+    },
+    {
+      "rank": 153,
+      "repo": "sdk",
+      "loc": 5544820,
+      "rate": 29181,
+      "time": 190.01
+    },
+    {
+      "rank": 154,
+      "repo": "pyasn1-modules",
+      "loc": 41401,
+      "rate": 29170,
+      "time": 1.42
+    },
+    {
+      "rank": 155,
+      "repo": "cython",
+      "loc": 370838,
+      "rate": 29060,
+      "time": 12.76
+    },
+    {
+      "rank": 156,
+      "repo": "alembic",
+      "loc": 61546,
+      "rate": 28842,
+      "time": 2.13
+    },
+    {
+      "rank": 157,
+      "repo": "river",
+      "loc": 17123,
+      "rate": 28793,
+      "time": 0.59
+    },
+    {
+      "rank": 158,
+      "repo": "pytudes",
+      "loc": 58398,
+      "rate": 28785,
+      "time": 2.03
+    },
+    {
+      "rank": 159,
+      "repo": "sqlalchemy",
+      "loc": 830448,
+      "rate": 28669,
+      "time": 28.97
+    },
+    {
+      "rank": 160,
+      "repo": "huggingface-hub",
+      "loc": 94622,
+      "rate": 28658,
+      "time": 3.3
+    },
+    {
+      "rank": 161,
+      "repo": "kemal",
+      "loc": 18802,
+      "rate": 28524,
+      "time": 0.66
+    },
+    {
+      "rank": 162,
+      "repo": "prompt-toolkit",
+      "loc": 54989,
+      "rate": 28358,
+      "time": 1.94
+    },
+    {
+      "rank": 163,
+      "repo": "grafana",
+      "loc": 2625836,
+      "rate": 28343,
+      "time": 92.64
+    },
+    {
+      "rank": 164,
+      "repo": "reveal.js",
+      "loc": 30908,
+      "rate": 28337,
+      "time": 1.09
+    },
+    {
+      "rank": 165,
+      "repo": "impacket",
+      "loc": 166836,
+      "rate": 28248,
+      "time": 5.91
+    },
+    {
+      "rank": 166,
+      "repo": "tensorflow",
+      "loc": 4992409,
+      "rate": 28197,
+      "time": 177.05
+    },
+    {
+      "rank": 167,
+      "repo": "playwright",
+      "loc": 547982,
+      "rate": 28188,
+      "time": 19.44
+    },
+    {
+      "rank": 168,
+      "repo": "kivy",
+      "loc": 165334,
+      "rate": 28176,
+      "time": 5.87
+    },
+    {
+      "rank": 169,
+      "repo": "fonttools",
+      "loc": 193827,
+      "rate": 28173,
+      "time": 6.88
+    },
+    {
+      "rank": 170,
+      "repo": "pgvector",
+      "loc": 26947,
+      "rate": 28163,
+      "time": 0.96
+    },
+    {
+      "rank": 171,
+      "repo": "gitgalaxy",
+      "loc": 235802,
+      "rate": 28089,
+      "time": 8.39
+    },
+    {
+      "rank": 172,
+      "repo": "tar",
+      "loc": 1579,
+      "rate": 28080,
+      "time": 0.06
+    },
+    {
+      "rank": 173,
+      "repo": "port_csharp_manageddoom",
+      "loc": 54514,
+      "rate": 28067,
+      "time": 1.94
+    },
+    {
+      "rank": 174,
+      "repo": "pip",
+      "loc": 136340,
+      "rate": 27988,
+      "time": 4.87
+    },
+    {
+      "rank": 175,
+      "repo": "Excalibur",
+      "loc": 137529,
+      "rate": 27919,
+      "time": 4.93
+    },
+    {
+      "rank": 176,
+      "repo": "workers-sdk",
+      "loc": 546552,
+      "rate": 27883,
+      "time": 19.6
+    },
+    {
+      "rank": 177,
+      "repo": "cli",
+      "loc": 98509,
+      "rate": 27841,
+      "time": 3.54
+    },
+    {
+      "rank": 178,
+      "repo": "google-auth",
+      "loc": 49942,
+      "rate": 27772,
+      "time": 1.8
+    },
+    {
+      "rank": 179,
+      "repo": "opencv",
+      "loc": 1410853,
+      "rate": 27744,
+      "time": 50.85
+    },
+    {
+      "rank": 180,
+      "repo": "nasm",
+      "loc": 111181,
+      "rate": 27742,
+      "time": 4.01
+    },
+    {
+      "rank": 181,
+      "repo": "igv.js",
+      "loc": 112965,
+      "rate": 27727,
+      "time": 4.07
+    },
+    {
+      "rank": 182,
+      "repo": "mall",
+      "loc": 111069,
+      "rate": 27673,
+      "time": 4.01
+    },
+    {
+      "rank": 183,
+      "repo": "coverage",
+      "loc": 45359,
+      "rate": 27634,
+      "time": 1.64
+    },
+    {
+      "rank": 184,
+      "repo": "type-fest",
+      "loc": 38169,
+      "rate": 27633,
+      "time": 1.38
+    },
+    {
+      "rank": 185,
+      "repo": "cyber",
+      "loc": 81525,
+      "rate": 27607,
+      "time": 2.95
+    },
+    {
+      "rank": 186,
+      "repo": "pydantic-core",
+      "loc": 80193,
+      "rate": 27591,
+      "time": 2.91
+    },
+    {
+      "rank": 187,
+      "repo": "rails",
+      "loc": 622025,
+      "rate": 27559,
+      "time": 22.57
+    },
+    {
+      "rank": 188,
+      "repo": "javascript-algorithms",
+      "loc": 45369,
+      "rate": 27508,
+      "time": 1.65
+    },
+    {
+      "rank": 189,
+      "repo": "psutil",
+      "loc": 52725,
+      "rate": 27428,
+      "time": 1.92
+    },
+    {
+      "rank": 190,
+      "repo": "libxev",
+      "loc": 23602,
+      "rate": 27348,
+      "time": 0.86
+    },
+    {
+      "rank": 191,
+      "repo": "AppFlowy",
+      "loc": 390158,
+      "rate": 27269,
+      "time": 14.31
+    },
+    {
+      "rank": 192,
+      "repo": "nushell",
+      "loc": 353737,
+      "rate": 27238,
+      "time": 12.99
+    },
+    {
+      "rank": 193,
+      "repo": "openai",
+      "loc": 137513,
+      "rate": 27157,
+      "time": 5.06
+    },
+    {
+      "rank": 194,
+      "repo": "setuptools",
+      "loc": 78694,
+      "rate": 27144,
+      "time": 2.9
+    },
+    {
+      "rank": 195,
+      "repo": "pydantic",
+      "loc": 112875,
+      "rate": 27039,
+      "time": 4.17
+    },
+    {
+      "rank": 196,
+      "repo": "jquery",
+      "loc": 47746,
+      "rate": 27015,
+      "time": 1.77
+    },
+    {
+      "rank": 197,
+      "repo": "tigerbeetle",
+      "loc": 208923,
+      "rate": 27015,
+      "time": 7.73
+    },
+    {
+      "rank": 198,
+      "repo": "nx",
+      "loc": 990286,
+      "rate": 26985,
+      "time": 36.7
+    },
+    {
+      "rank": 199,
+      "repo": "vapor",
+      "loc": 39328,
+      "rate": 26979,
+      "time": 1.46
+    },
+    {
+      "rank": 200,
+      "repo": "spock",
+      "loc": 136515,
+      "rate": 26850,
+      "time": 5.08
+    },
+    {
+      "rank": 201,
+      "repo": "gutenberg",
+      "loc": 1274774,
+      "rate": 26792,
+      "time": 47.58
+    },
+    {
+      "rank": 202,
+      "repo": "roslyn",
+      "loc": 6052327,
+      "rate": 26756,
+      "time": 226.2
+    },
+    {
+      "rank": 203,
+      "repo": "node",
+      "loc": 1000231,
+      "rate": 26697,
+      "time": 37.47
+    },
+    {
+      "rank": 204,
+      "repo": "rdkit",
+      "loc": 716629,
+      "rate": 26567,
+      "time": 26.97
+    },
+    {
+      "rank": 205,
+      "repo": "swift",
+      "loc": 3709085,
+      "rate": 26500,
+      "time": 139.97
+    },
+    {
+      "rank": 206,
+      "repo": "pillow",
+      "loc": 124188,
+      "rate": 26405,
+      "time": 4.7
+    },
+    {
+      "rank": 207,
+      "repo": "@grpc_grpc-js",
+      "loc": 28881,
+      "rate": 26401,
+      "time": 1.09
+    },
+    {
+      "rank": 208,
+      "repo": "black",
+      "loc": 46364,
+      "rate": 26339,
+      "time": 1.76
+    },
+    {
+      "rank": 209,
+      "repo": "elasticsearch",
+      "loc": 1689726,
+      "rate": 26173,
+      "time": 64.56
+    },
+    {
+      "rank": 210,
+      "repo": "rollup-plugin-node-builtins",
+      "loc": 13467,
+      "rate": 26111,
+      "time": 0.52
+    },
+    {
+      "rank": 211,
+      "repo": "vue",
+      "loc": 81366,
+      "rate": 26094,
+      "time": 3.12
+    },
+    {
+      "rank": 212,
+      "repo": "opentelemetry-semantic-co...",
+      "loc": 20364,
+      "rate": 26071,
+      "time": 0.78
+    },
+    {
+      "rank": 213,
+      "repo": "pyparsing",
+      "loc": 94328,
+      "rate": 26023,
+      "time": 3.62
+    },
+    {
+      "rank": 214,
+      "repo": "jellyfin",
+      "loc": 269075,
+      "rate": 25882,
+      "time": 10.4
+    },
+    {
+      "rank": 215,
+      "repo": "root",
+      "loc": 3134714,
+      "rate": 25840,
+      "time": 121.31
+    },
+    {
+      "rank": 216,
+      "repo": "tailwindcss",
+      "loc": 141170,
+      "rate": 25669,
+      "time": 5.5
+    },
+    {
+      "rank": 217,
+      "repo": "google-api-core",
+      "loc": 28613,
+      "rate": 25621,
+      "time": 1.12
+    },
+    {
+      "rank": 218,
+      "repo": "che-che4z-lsp-for-cobol",
+      "loc": 294582,
+      "rate": 25610,
+      "time": 11.5
+    },
+    {
+      "rank": 219,
+      "repo": "livecode",
+      "loc": 325539,
+      "rate": 25599,
+      "time": 12.72
+    },
+    {
+      "rank": 220,
+      "repo": "canvas-lms",
+      "loc": 3283550,
+      "rate": 25595,
+      "time": 128.29
+    },
+    {
+      "rank": 221,
+      "repo": "django",
+      "loc": 695910,
+      "rate": 25491,
+      "time": 27.3
+    },
+    {
+      "rank": 222,
+      "repo": "blast",
+      "loc": 249958,
+      "rate": 25337,
+      "time": 9.87
+    },
+    {
+      "rank": 223,
+      "repo": "@node-red_nodes",
+      "loc": 47700,
+      "rate": 25312,
+      "time": 1.88
+    },
+    {
+      "rank": 224,
+      "repo": "cryptography",
+      "loc": 95670,
+      "rate": 25258,
+      "time": 3.79
+    },
+    {
+      "rank": 225,
+      "repo": "werkzeug",
+      "loc": 35496,
+      "rate": 25249,
+      "time": 1.41
+    },
+    {
+      "rank": 226,
+      "repo": "desktop",
+      "loc": 186693,
+      "rate": 25219,
+      "time": 7.4
+    },
+    {
+      "rank": 227,
+      "repo": "discourse",
+      "loc": 1784160,
+      "rate": 25088,
+      "time": 71.12
+    },
+    {
+      "rank": 228,
+      "repo": "openpyxl",
+      "loc": 28989,
+      "rate": 25047,
+      "time": 1.16
+    },
+    {
+      "rank": 229,
+      "repo": "aiohttp",
+      "loc": 103748,
+      "rate": 25030,
+      "time": 4.14
+    },
+    {
+      "rank": 230,
+      "repo": "mcp",
+      "loc": 65603,
+      "rate": 24874,
+      "time": 2.64
+    },
+    {
+      "rank": 231,
+      "repo": "cypress",
+      "loc": 587039,
+      "rate": 24800,
+      "time": 23.67
+    },
+    {
+      "rank": 232,
+      "repo": "pixijs",
+      "loc": 201117,
+      "rate": 24788,
+      "time": 8.11
+    },
+    {
+      "rank": 233,
+      "repo": "selenium",
+      "loc": 532279,
+      "rate": 24784,
+      "time": 21.48
+    },
+    {
+      "rank": 234,
+      "repo": "textual",
+      "loc": 176351,
+      "rate": 24772,
+      "time": 7.12
+    },
+    {
+      "rank": 235,
+      "repo": "jenkins",
+      "loc": 640445,
+      "rate": 24694,
+      "time": 25.94
+    },
+    {
+      "rank": 236,
+      "repo": "pypy",
+      "loc": 1452028,
+      "rate": 24649,
+      "time": 58.91
+    },
+    {
+      "rank": 237,
+      "repo": "opentelemetry-sdk",
+      "loc": 34030,
+      "rate": 24632,
+      "time": 1.38
+    },
+    {
+      "rank": 238,
+      "repo": "@node-red_runtime",
+      "loc": 15633,
+      "rate": 24625,
+      "time": 0.63
+    },
+    {
+      "rank": 239,
+      "repo": "azure-core",
+      "loc": 44716,
+      "rate": 24556,
+      "time": 1.82
+    },
+    {
+      "rank": 240,
+      "repo": "libwww-perl",
+      "loc": 16014,
+      "rate": 24466,
+      "time": 0.65
+    },
+    {
+      "rank": 241,
+      "repo": "swc",
+      "loc": 5158819,
+      "rate": 24377,
+      "time": 211.63
+    },
+    {
+      "rank": 242,
+      "repo": "vscode",
+      "loc": 2424459,
+      "rate": 24350,
+      "time": 99.57
+    },
+    {
+      "rank": 243,
+      "repo": "kafka",
+      "loc": 1674586,
+      "rate": 24349,
+      "time": 68.77
+    },
+    {
+      "rank": 244,
+      "repo": "brew",
+      "loc": 210191,
+      "rate": 24263,
+      "time": 8.66
+    },
+    {
+      "rank": 245,
+      "repo": "cffi",
+      "loc": 54321,
+      "rate": 24243,
+      "time": 2.24
+    },
+    {
+      "rank": 246,
+      "repo": "react-flow",
+      "loc": 51310,
+      "rate": 24071,
+      "time": 2.13
+    },
+    {
+      "rank": 247,
+      "repo": "IBM-Z-zOS",
+      "loc": 110555,
+      "rate": 24022,
+      "time": 4.6
+    },
+    {
+      "rank": 248,
+      "repo": "Cobol-Projects",
+      "loc": 39320,
+      "rate": 24018,
+      "time": 1.64
+    },
+    {
+      "rank": 249,
+      "repo": "storybook",
+      "loc": 583479,
+      "rate": 23740,
+      "time": 24.58
+    },
+    {
+      "rank": 250,
+      "repo": "alire",
+      "loc": 97771,
+      "rate": 23726,
+      "time": 4.12
+    },
+    {
+      "rank": 251,
+      "repo": "click",
+      "loc": 26247,
+      "rate": 23677,
+      "time": 1.11
+    },
+    {
+      "rank": 252,
+      "repo": "circuitpython",
+      "loc": 622934,
+      "rate": 23656,
+      "time": 26.33
+    },
+    {
+      "rank": 253,
+      "repo": "angr",
+      "loc": 323788,
+      "rate": 23571,
+      "time": 13.74
+    },
+    {
+      "rank": 254,
+      "repo": "fastapi",
+      "loc": 144368,
+      "rate": 23513,
+      "time": 6.14
+    },
+    {
+      "rank": 255,
+      "repo": "dnspython",
+      "loc": 54835,
+      "rate": 23459,
+      "time": 2.34
+    },
+    {
+      "rank": 256,
+      "repo": "attrs",
+      "loc": 26713,
+      "rate": 23453,
+      "time": 1.14
+    },
+    {
+      "rank": 257,
+      "repo": "kotlin",
+      "loc": 7629735,
+      "rate": 23398,
+      "time": 326.08
+    },
+    {
+      "rank": 258,
+      "repo": "cics-banking-sample-appli...",
+      "loc": 68919,
+      "rate": 23276,
+      "time": 2.96
+    },
+    {
+      "rank": 259,
+      "repo": "pynacl",
+      "loc": 104963,
+      "rate": 23262,
+      "time": 4.51
+    },
+    {
+      "rank": 260,
+      "repo": "docker-py",
+      "loc": 32138,
+      "rate": 23145,
+      "time": 1.39
+    },
+    {
+      "rank": 261,
+      "repo": "grpcio",
+      "loc": 464491,
+      "rate": 23112,
+      "time": 20.1
+    },
+    {
+      "rank": 262,
+      "repo": "okhttp",
+      "loc": 151901,
+      "rate": 23097,
+      "time": 6.58
+    },
+    {
+      "rank": 263,
+      "repo": "gradle",
+      "loc": 2477158,
+      "rate": 22964,
+      "time": 107.87
+    },
+    {
+      "rank": 264,
+      "repo": "RaspberryPi",
+      "loc": 279752,
+      "rate": 22894,
+      "time": 12.22
+    },
+    {
+      "rank": 265,
+      "repo": "deepl-node",
+      "loc": 1414,
+      "rate": 22871,
+      "time": 0.06
+    },
+    {
+      "rank": 266,
+      "repo": "freeCodeCamp",
+      "loc": 161929,
+      "rate": 22852,
+      "time": 7.09
+    },
+    {
+      "rank": 267,
+      "repo": "ant-design",
+      "loc": 303430,
+      "rate": 22845,
+      "time": 13.28
+    },
+    {
+      "rank": 268,
+      "repo": "protobuf",
+      "loc": 53402,
+      "rate": 22828,
+      "time": 2.34
+    },
+    {
+      "rank": 269,
+      "repo": "DSF",
+      "loc": 583978,
+      "rate": 22760,
+      "time": 25.66
+    },
+    {
+      "rank": 270,
+      "repo": "fsspec",
+      "loc": 21979,
+      "rate": 22450,
+      "time": 0.98
+    },
+    {
+      "rank": 271,
+      "repo": "fineract",
+      "loc": 885772,
+      "rate": 22358,
+      "time": 39.62
+    },
+    {
+      "rank": 272,
+      "repo": "azure-identity",
+      "loc": 34711,
+      "rate": 22346,
+      "time": 1.55
+    },
+    {
+      "rank": 273,
+      "repo": "snowflake-connector-python",
+      "loc": 66378,
+      "rate": 22324,
+      "time": 2.97
+    },
+    {
+      "rank": 274,
+      "repo": "jinja2",
+      "loc": 22977,
+      "rate": 22276,
+      "time": 1.03
+    },
+    {
+      "rank": 275,
+      "repo": "TypeScript",
+      "loc": 3668737,
+      "rate": 22255,
+      "time": 164.85
+    },
+    {
+      "rank": 276,
+      "repo": "zap",
+      "loc": 66310,
+      "rate": 22189,
+      "time": 2.99
+    },
+    {
+      "rank": 277,
+      "repo": "beautifulsoup4",
+      "loc": 24189,
+      "rate": 22177,
+      "time": 1.09
+    },
+    {
+      "rank": 278,
+      "repo": "substrate",
+      "loc": 605983,
+      "rate": 22175,
+      "time": 27.33
+    },
+    {
+      "rank": 279,
+      "repo": "assemblyscript",
+      "loc": 119754,
+      "rate": 22076,
+      "time": 5.42
+    },
+    {
+      "rank": 280,
+      "repo": "gitpython",
+      "loc": 19542,
+      "rate": 22050,
+      "time": 0.89
+    },
+    {
+      "rank": 281,
+      "repo": "jedi",
+      "loc": 46811,
+      "rate": 22016,
+      "time": 2.13
+    },
+    {
+      "rank": 282,
+      "repo": "lxml",
+      "loc": 119137,
+      "rate": 21972,
+      "time": 5.42
+    },
+    {
+      "rank": 283,
+      "repo": "urllib3",
+      "loc": 32952,
+      "rate": 21954,
+      "time": 1.5
+    },
+    {
+      "rank": 284,
+      "repo": "psycopg2-binary",
+      "loc": 41885,
+      "rate": 21951,
+      "time": 1.91
+    },
+    {
+      "rank": 285,
+      "repo": "mypy",
+      "loc": 208518,
+      "rate": 21944,
+      "time": 9.5
+    },
+    {
+      "rank": 286,
+      "repo": "zstandard",
+      "loc": 30252,
+      "rate": 21898,
+      "time": 1.38
+    },
+    {
+      "rank": 287,
+      "repo": "typescript-eslint",
+      "loc": 339830,
+      "rate": 21841,
+      "time": 15.56
+    },
+    {
+      "rank": 288,
+      "repo": "httpx",
+      "loc": 19103,
+      "rate": 21819,
+      "time": 0.88
+    },
+    {
+      "rank": 289,
+      "repo": "aeson",
+      "loc": 27001,
+      "rate": 21774,
+      "time": 1.24
+    },
+    {
+      "rank": 290,
+      "repo": "GitPython",
+      "loc": 33397,
+      "rate": 21758,
+      "time": 1.53
+    },
+    {
+      "rank": 291,
+      "repo": "googleapis-common-protos",
+      "loc": 13813,
+      "rate": 21591,
+      "time": 0.64
+    },
+    {
+      "rank": 292,
+      "repo": "pathspec",
+      "loc": 15774,
+      "rate": 21571,
+      "time": 0.73
+    },
+    {
+      "rank": 293,
+      "repo": "temp",
+      "loc": 18566,
+      "rate": 21523,
+      "time": 0.86
+    },
+    {
+      "rank": 294,
+      "repo": "sokol-zig",
+      "loc": 88181,
+      "rate": 21385,
+      "time": 4.12
+    },
+    {
+      "rank": 295,
+      "repo": "runtime",
+      "loc": 11086391,
+      "rate": 21348,
+      "time": 519.32
+    },
+    {
+      "rank": 296,
+      "repo": "aws-mainframe-modernizati...",
+      "loc": 58260,
+      "rate": 21334,
+      "time": 2.73
+    },
+    {
+      "rank": 297,
+      "repo": "fd",
+      "loc": 11282,
+      "rate": 21330,
+      "time": 0.53
+    },
+    {
+      "rank": 298,
+      "repo": "nvda",
+      "loc": 241300,
+      "rate": 21322,
+      "time": 11.32
+    },
+    {
+      "rank": 299,
+      "repo": "sentry",
+      "loc": 3051891,
+      "rate": 21320,
+      "time": 143.15
+    },
+    {
+      "rank": 300,
+      "repo": "poetry-core",
+      "loc": 49116,
+      "rate": 21214,
+      "time": 2.32
+    },
+    {
+      "rank": 301,
+      "repo": "micropython-ulab",
+      "loc": 27941,
+      "rate": 21204,
+      "time": 1.32
+    },
+    {
+      "rank": 302,
+      "repo": "s3transfer",
+      "loc": 22330,
+      "rate": 21138,
+      "time": 1.06
+    },
+    {
+      "rank": 303,
+      "repo": "guzzle",
+      "loc": 17820,
+      "rate": 21130,
+      "time": 0.84
+    },
+    {
+      "rank": 304,
+      "repo": "zOS-BCPii",
+      "loc": 19152,
+      "rate": 21060,
+      "time": 0.91
+    },
+    {
+      "rank": 305,
+      "repo": "nest",
+      "loc": 122890,
+      "rate": 21055,
+      "time": 5.84
+    },
+    {
+      "rank": 306,
+      "repo": "pygments",
+      "loc": 193506,
+      "rate": 21011,
+      "time": 9.21
+    },
+    {
+      "rank": 307,
+      "repo": "typeorm",
+      "loc": 300525,
+      "rate": 20973,
+      "time": 14.33
+    },
+    {
+      "rank": 308,
+      "repo": "oauthlib",
+      "loc": 22324,
+      "rate": 20904,
+      "time": 1.07
+    },
+    {
+      "rank": 309,
+      "repo": "docker",
+      "loc": 14206,
+      "rate": 20836,
+      "time": 0.68
+    },
+    {
+      "rank": 310,
+      "repo": "grpcio-tools",
+      "loc": 47187,
+      "rate": 20812,
+      "time": 2.27
+    },
+    {
+      "rank": 311,
+      "repo": "cics-genapp",
+      "loc": 18566,
+      "rate": 20807,
+      "time": 0.89
+    },
+    {
+      "rank": 312,
+      "repo": "angular",
+      "loc": 345488,
+      "rate": 20690,
+      "time": 16.7
+    },
+    {
+      "rank": 313,
+      "repo": "pwntools",
+      "loc": 64591,
+      "rate": 20646,
+      "time": 3.13
+    },
+    {
+      "rank": 314,
+      "repo": "langchain",
+      "loc": 38996,
+      "rate": 20631,
+      "time": 1.89
+    },
+    {
+      "rank": 315,
+      "repo": "bevy",
+      "loc": 592191,
+      "rate": 20487,
+      "time": 28.91
+    },
+    {
+      "rank": 316,
+      "repo": "ansible",
+      "loc": 370998,
+      "rate": 20465,
+      "time": 18.13
+    },
+    {
+      "rank": 317,
+      "repo": "ngl",
+      "loc": 87239,
+      "rate": 20336,
+      "time": 4.29
+    },
+    {
+      "rank": 318,
+      "repo": "CobolCraft",
+      "loc": 31686,
+      "rate": 20091,
+      "time": 1.58
+    },
+    {
+      "rank": 319,
+      "repo": "cosmopolitan",
+      "loc": 541065,
+      "rate": 20024,
+      "time": 27.02
+    },
+    {
+      "rank": 320,
+      "repo": "esphome",
+      "loc": 617044,
+      "rate": 19895,
+      "time": 31.02
+    },
+    {
+      "rank": 321,
+      "repo": "AFNetworking",
+      "loc": 24857,
+      "rate": 19784,
+      "time": 1.26
+    },
+    {
+      "rank": 322,
+      "repo": "opensourcecobol4j-src",
+      "loc": 480638,
+      "rate": 19739,
+      "time": 24.35
+    },
+    {
+      "rank": 323,
+      "repo": "prisma",
+      "loc": 249613,
+      "rate": 19702,
+      "time": 12.67
+    },
+    {
+      "rank": 324,
+      "repo": "Babylon.js",
+      "loc": 852235,
+      "rate": 19349,
+      "time": 44.05
+    },
+    {
+      "rank": 325,
+      "repo": "websockets",
+      "loc": 23694,
+      "rate": 19348,
+      "time": 1.22
+    },
+    {
+      "rank": 326,
+      "repo": "tornado",
+      "loc": 48463,
+      "rate": 19306,
+      "time": 2.51
+    },
+    {
+      "rank": 327,
+      "repo": "spring-boot",
+      "loc": 942987,
+      "rate": 19276,
+      "time": 48.92
+    },
+    {
+      "rank": 328,
+      "repo": "retrofit",
+      "loc": 62506,
+      "rate": 19207,
+      "time": 3.25
+    },
+    {
+      "rank": 329,
+      "repo": "starlette",
+      "loc": 23527,
+      "rate": 19192,
+      "time": 1.23
+    },
+    {
+      "rank": 330,
+      "repo": "typer",
+      "loc": 26140,
+      "rate": 19164,
+      "time": 1.36
+    },
+    {
+      "rank": 331,
+      "repo": "blst",
+      "loc": 49394,
+      "rate": 18875,
+      "time": 2.62
+    },
+    {
+      "rank": 332,
+      "repo": "airflow",
+      "loc": 1585003,
+      "rate": 18827,
+      "time": 84.19
+    },
+    {
+      "rank": 333,
+      "repo": "vscode_cobol",
+      "loc": 32893,
+      "rate": 18718,
+      "time": 1.76
+    },
+    {
+      "rank": 334,
+      "repo": "pylint",
+      "loc": 131809,
+      "rate": 18651,
+      "time": 7.07
+    },
+    {
+      "rank": 335,
+      "repo": "sqlmap",
+      "loc": 72668,
+      "rate": 18617,
+      "time": 3.9
+    },
+    {
+      "rank": 336,
+      "repo": "deno",
+      "loc": 1042740,
+      "rate": 18602,
+      "time": 56.06
+    },
+    {
+      "rank": 337,
+      "repo": "ionic-framework",
+      "loc": 252302,
+      "rate": 18568,
+      "time": 13.59
+    },
+    {
+      "rank": 338,
+      "repo": "curve25519-dalek",
+      "loc": 44181,
+      "rate": 18432,
+      "time": 2.4
+    },
+    {
+      "rank": 339,
+      "repo": "httpcore",
+      "loc": 13536,
+      "rate": 18354,
+      "time": 0.74
+    },
+    {
+      "rank": 340,
+      "repo": "wgpu",
+      "loc": 351044,
+      "rate": 18352,
+      "time": 19.13
+    },
+    {
+      "rank": 341,
+      "repo": "anyio",
+      "loc": 26618,
+      "rate": 18133,
+      "time": 1.47
+    },
+    {
+      "rank": 342,
+      "repo": "che-che4z-lsp-for-hlasm",
+      "loc": 161669,
+      "rate": 18106,
+      "time": 8.93
+    },
+    {
+      "rank": 343,
+      "repo": "boto3",
+      "loc": 10638,
+      "rate": 18097,
+      "time": 0.59
+    },
+    {
+      "rank": 344,
+      "repo": "berry",
+      "loc": 116684,
+      "rate": 18041,
+      "time": 6.47
+    },
+    {
+      "rank": 345,
+      "repo": "prettier",
+      "loc": 227710,
+      "rate": 17946,
+      "time": 12.69
+    },
+    {
+      "rank": 346,
+      "repo": "otterkit",
+      "loc": 23343,
+      "rate": 17846,
+      "time": 1.31
+    },
+    {
+      "rank": 347,
+      "repo": "db2unit",
+      "loc": 9149,
+      "rate": 17802,
+      "time": 0.51
+    },
+    {
+      "rank": 348,
+      "repo": "pywat",
+      "loc": 699,
+      "rate": 17729,
+      "time": 0.04
+    },
+    {
+      "rank": 349,
+      "repo": "joblib",
+      "loc": 25657,
+      "rate": 17711,
+      "time": 1.45
+    },
+    {
+      "rank": 350,
+      "repo": "odoo",
+      "loc": 2820312,
+      "rate": 17706,
+      "time": 159.29
+    },
+    {
+      "rank": 351,
+      "repo": "rich",
+      "loc": 57814,
+      "rate": 17657,
+      "time": 3.27
+    },
+    {
+      "rank": 352,
+      "repo": "cobol-check",
+      "loc": 29836,
+      "rate": 17637,
+      "time": 1.69
+    },
+    {
+      "rank": 353,
+      "repo": "stdlib",
+      "loc": 47021,
+      "rate": 17540,
+      "time": 2.68
+    },
+    {
+      "rank": 354,
+      "repo": "rust",
+      "loc": 3710073,
+      "rate": 17510,
+      "time": 211.88
+    },
+    {
+      "rank": 355,
+      "repo": "zig-book",
+      "loc": 35226,
+      "rate": 17374,
+      "time": 2.03
+    },
+    {
+      "rank": 356,
+      "repo": "godot",
+      "loc": 1800130,
+      "rate": 17356,
+      "time": 103.72
+    },
+    {
+      "rank": 357,
+      "repo": "flask",
+      "loc": 19782,
+      "rate": 17332,
+      "time": 1.14
+    },
+    {
+      "rank": 358,
+      "repo": "@rollup_wasm-node",
+      "loc": 858,
+      "rate": 17283,
+      "time": 0.05
+    },
+    {
+      "rank": 359,
+      "repo": "avvio",
+      "loc": 8629,
+      "rate": 17282,
+      "time": 0.5
+    },
+    {
+      "rank": 360,
+      "repo": "ruamel-yaml",
+      "loc": 17554,
+      "rate": 17233,
+      "time": 1.02
+    },
+    {
+      "rank": 361,
+      "repo": "db-tutorial",
+      "loc": 32384,
+      "rate": 17197,
+      "time": 1.88
+    },
+    {
+      "rank": 362,
+      "repo": "cytoscape.js",
+      "loc": 145981,
+      "rate": 17190,
+      "time": 8.49
+    },
+    {
+      "rank": 363,
+      "repo": "xv6-public",
+      "loc": 10869,
+      "rate": 16964,
+      "time": 0.64
+    },
+    {
+      "rank": 364,
+      "repo": "pyasn1",
+      "loc": 22321,
+      "rate": 16624,
+      "time": 1.34
+    },
+    {
+      "rank": 365,
+      "repo": "@workos-inc_node",
+      "loc": 27626,
+      "rate": 16620,
+      "time": 1.66
+    },
+    {
+      "rank": 366,
+      "repo": "opentelemetry-api",
+      "loc": 11603,
+      "rate": 16436,
+      "time": 0.71
+    },
+    {
+      "rank": 367,
+      "repo": "rust-analyzer",
+      "loc": 537769,
+      "rate": 16351,
+      "time": 32.89
+    },
+    {
+      "rank": 368,
+      "repo": "macports-base",
+      "loc": 22200,
+      "rate": 16238,
+      "time": 1.37
+    },
+    {
+      "rank": 369,
+      "repo": "wrapt",
+      "loc": 19218,
+      "rate": 16217,
+      "time": 1.19
+    },
+    {
+      "rank": 370,
+      "repo": "cics-event-consumer",
+      "loc": 12674,
+      "rate": 16111,
+      "time": 0.79
+    },
+    {
+      "rank": 371,
+      "repo": "os-tutorial",
+      "loc": 10992,
+      "rate": 16106,
+      "time": 0.68
+    },
+    {
+      "rank": 372,
+      "repo": "@onesignal_node-onesignal",
+      "loc": 636,
+      "rate": 16029,
+      "time": 0.04
+    },
+    {
+      "rank": 373,
+      "repo": "distlib",
+      "loc": 19724,
+      "rate": 16012,
+      "time": 1.23
+    },
+    {
+      "rank": 374,
+      "repo": "cobol-programming-course",
+      "loc": 13268,
+      "rate": 15921,
+      "time": 0.83
+    },
+    {
+      "rank": 375,
+      "repo": "next.js",
+      "loc": 1389242,
+      "rate": 15871,
+      "time": 87.53
+    },
+    {
+      "rank": 376,
+      "repo": "wasmtime",
+      "loc": 674596,
+      "rate": 15794,
+      "time": 42.71
+    },
+    {
+      "rank": 377,
+      "repo": "quote",
+      "loc": 4259,
+      "rate": 15783,
+      "time": 0.27
+    },
+    {
+      "rank": 378,
+      "repo": "xmonad",
+      "loc": 9744,
+      "rate": 15728,
+      "time": 0.62
+    },
+    {
+      "rank": 379,
+      "repo": "node-geocoder",
+      "loc": 4737,
+      "rate": 15695,
+      "time": 0.3
+    },
+    {
+      "rank": 380,
+      "repo": "websocket-client",
+      "loc": 9213,
+      "rate": 15529,
+      "time": 0.59
+    },
+    {
+      "rank": 381,
+      "repo": "serenity",
+      "loc": 1533661,
+      "rate": 15365,
+      "time": 99.82
+    },
+    {
+      "rank": 382,
+      "repo": "node-html-markdown",
+      "loc": 614,
+      "rate": 15364,
+      "time": 0.04
+    },
+    {
+      "rank": 383,
+      "repo": "cron",
+      "loc": 1430,
+      "rate": 15346,
+      "time": 0.09
+    },
+    {
+      "rank": 384,
+      "repo": "core",
+      "loc": 3577618,
+      "rate": 15187,
+      "time": 235.57
+    },
+    {
+      "rank": 385,
+      "repo": "pydantic-settings",
+      "loc": 18747,
+      "rate": 15155,
+      "time": 1.24
+    },
+    {
+      "rank": 386,
+      "repo": "wcwidth",
+      "loc": 9522,
+      "rate": 15094,
+      "time": 0.63
+    },
+    {
+      "rank": 387,
+      "repo": "msal",
+      "loc": 13772,
+      "rate": 14918,
+      "time": 0.92
+    },
+    {
+      "rank": 388,
+      "repo": "bootloader",
+      "loc": 11568,
+      "rate": 14917,
+      "time": 0.78
+    },
+    {
+      "rank": 389,
+      "repo": "referencing",
+      "loc": 11733,
+      "rate": 14868,
+      "time": 0.79
+    },
+    {
+      "rank": 390,
+      "repo": "capstone",
+      "loc": 684407,
+      "rate": 14775,
+      "time": 46.32
+    },
+    {
+      "rank": 391,
+      "repo": "pyarmor",
+      "loc": 13290,
+      "rate": 14416,
+      "time": 0.92
+    },
+    {
+      "rank": 392,
+      "repo": "uvicorn",
+      "loc": 12676,
+      "rate": 14393,
+      "time": 0.88
+    },
+    {
+      "rank": 393,
+      "repo": "pycparser",
+      "loc": 17520,
+      "rate": 14386,
+      "time": 1.22
+    },
+    {
+      "rank": 394,
+      "repo": "tauri",
+      "loc": 120862,
+      "rate": 14385,
+      "time": 8.4
+    },
+    {
+      "rank": 395,
+      "repo": "prokka",
+      "loc": 21570,
+      "rate": 14282,
+      "time": 1.51
+    },
+    {
+      "rank": 396,
+      "repo": "markdown-it-py",
+      "loc": 8090,
+      "rate": 14177,
+      "time": 0.57
+    },
+    {
+      "rank": 397,
+      "repo": "proto-plus",
+      "loc": 8151,
+      "rate": 14133,
+      "time": 0.58
+    },
+    {
+      "rank": 398,
+      "repo": "aiobotocore",
+      "loc": 11959,
+      "rate": 14088,
+      "time": 0.85
+    },
+    {
+      "rank": 399,
+      "repo": "bitcoin-0.1.0",
+      "loc": 20257,
+      "rate": 13986,
+      "time": 1.45
+    },
+    {
+      "rank": 400,
+      "repo": "contourpy",
+      "loc": 20551,
+      "rate": 13935,
+      "time": 1.47
+    },
+    {
+      "rank": 401,
+      "repo": "charset-normalizer",
+      "loc": 8543,
+      "rate": 13876,
+      "time": 0.62
+    },
+    {
+      "rank": 402,
+      "repo": "multidict",
+      "loc": 16082,
+      "rate": 13622,
+      "time": 1.18
+    },
+    {
+      "rank": 403,
+      "repo": "greenlet",
+      "loc": 17007,
+      "rate": 13461,
+      "time": 1.26
+    },
+    {
+      "rank": 404,
+      "repo": "pexpect",
+      "loc": 13947,
+      "rate": 13234,
+      "time": 1.05
+    },
+    {
+      "rank": 405,
+      "repo": "functional",
+      "loc": 9189,
+      "rate": 13208,
+      "time": 0.7
+    },
+    {
+      "rank": 406,
+      "repo": "rollup-plugin-node-polyfills",
+      "loc": 52298,
+      "rate": 13139,
+      "time": 3.98
+    },
+    {
+      "rank": 407,
+      "repo": "packaging",
+      "loc": 15459,
+      "rate": 13048,
+      "time": 1.18
+    },
+    {
+      "rank": 408,
+      "repo": "pyyaml",
+      "loc": 12408,
+      "rate": 12856,
+      "time": 0.97
+    },
+    {
+      "rank": 409,
+      "repo": "xero-node",
+      "loc": 712,
+      "rate": 12842,
+      "time": 0.06
+    },
+    {
+      "rank": 410,
+      "repo": "regex",
+      "loc": 72356,
+      "rate": 12553,
+      "time": 5.76
+    },
+    {
+      "rank": 411,
+      "repo": "tqdm",
+      "loc": 10030,
+      "rate": 12492,
+      "time": 0.8
+    },
+    {
+      "rank": 412,
+      "repo": "WorldWideWeb",
+      "loc": 8984,
+      "rate": 12487,
+      "time": 0.72
+    },
+    {
+      "rank": 413,
+      "repo": "docstring-parser",
+      "loc": 6162,
+      "rate": 12474,
+      "time": 0.49
+    },
+    {
+      "rank": 414,
+      "repo": "@devlikeapro_n8n-openapi-...",
+      "loc": 429,
+      "rate": 12447,
+      "time": 0.03
+    },
+    {
+      "rank": 415,
+      "repo": "tomlkit",
+      "loc": 13882,
+      "rate": 12433,
+      "time": 1.12
+    },
+    {
+      "rank": 416,
+      "repo": "awscli",
+      "loc": 42094,
+      "rate": 12409,
+      "time": 3.39
+    },
+    {
+      "rank": 417,
+      "repo": "DOOM-fire-zig",
+      "loc": 1947,
+      "rate": 12329,
+      "time": 0.16
+    },
+    {
+      "rank": 418,
+      "repo": "ruff",
+      "loc": 413227,
+      "rate": 12312,
+      "time": 33.56
+    },
+    {
+      "rank": 419,
+      "repo": "asm",
+      "loc": 4473,
+      "rate": 12257,
+      "time": 0.36
+    },
+    {
+      "rank": 420,
+      "repo": "COBOL_Tutorial",
+      "loc": 3532,
+      "rate": 12249,
+      "time": 0.29
+    },
+    {
+      "rank": 421,
+      "repo": "pytest-asyncio",
+      "loc": 6116,
+      "rate": 12229,
+      "time": 0.5
+    },
+    {
+      "rank": 422,
+      "repo": "ack3",
+      "loc": 22044,
+      "rate": 12176,
+      "time": 1.81
+    },
+    {
+      "rank": 423,
+      "repo": "config",
+      "loc": 5021,
+      "rate": 12016,
+      "time": 0.42
+    },
+    {
+      "rank": 424,
+      "repo": "soupsieve",
+      "loc": 12187,
+      "rate": 11989,
+      "time": 1.02
+    },
+    {
+      "rank": 425,
+      "repo": "ncdu",
+      "loc": 6576,
+      "rate": 11930,
+      "time": 0.55
+    },
+    {
+      "rank": 426,
+      "repo": "pillman",
+      "loc": 2182,
+      "rate": 11892,
+      "time": 0.18
+    },
+    {
+      "rank": 427,
+      "repo": "@node-red_editor-api",
+      "loc": 3674,
+      "rate": 11872,
+      "time": 0.31
+    },
+    {
+      "rank": 428,
+      "repo": "pyjwt",
+      "loc": 8105,
+      "rate": 11754,
+      "time": 0.69
+    },
+    {
+      "rank": 429,
+      "repo": "requests",
+      "loc": 13119,
+      "rate": 11644,
+      "time": 1.13
+    },
+    {
+      "rank": 430,
+      "repo": "rimraf",
+      "loc": 390,
+      "rate": 11395,
+      "time": 0.03
+    },
+    {
+      "rank": 431,
+      "repo": "type-challenges",
+      "loc": 16462,
+      "rate": 11329,
+      "time": 1.45
+    },
+    {
+      "rank": 432,
+      "repo": "srfi-1",
+      "loc": 5316,
+      "rate": 11319,
+      "time": 0.47
+    },
+    {
+      "rank": 433,
+      "repo": "gitdb",
+      "loc": 6082,
+      "rate": 11308,
+      "time": 0.54
+    },
+    {
+      "rank": 434,
+      "repo": "@livekit_rtc-node",
+      "loc": 7447,
+      "rate": 11269,
+      "time": 0.66
+    },
+    {
+      "rank": 435,
+      "repo": "js-beautify",
+      "loc": 15078,
+      "rate": 11194,
+      "time": 1.35
+    },
+    {
+      "rank": 436,
+      "repo": "@module-federation_node",
+      "loc": 368,
+      "rate": 11057,
+      "time": 0.03
+    },
+    {
+      "rank": 437,
+      "repo": "yarl",
+      "loc": 10966,
+      "rate": 11019,
+      "time": 1.0
+    },
+    {
+      "rank": 438,
+      "repo": "material-ui",
+      "loc": 844597,
+      "rate": 10994,
+      "time": 76.82
+    },
+    {
+      "rank": 439,
+      "repo": "bootOS",
+      "loc": 2021,
+      "rate": 10980,
+      "time": 0.18
+    },
+    {
+      "rank": 440,
+      "repo": "requests-toolbelt",
+      "loc": 6910,
+      "rate": 10892,
+      "time": 0.63
+    },
+    {
+      "rank": 441,
+      "repo": "virtualenv",
+      "loc": 14698,
+      "rate": 10821,
+      "time": 1.36
+    },
+    {
+      "rank": 442,
+      "repo": "css_doom_typescript",
+      "loc": 7076,
+      "rate": 10791,
+      "time": 0.66
+    },
+    {
+      "rank": 443,
+      "repo": "tabulate",
+      "loc": 10077,
+      "rate": 10759,
+      "time": 0.94
+    },
+    {
+      "rank": 444,
+      "repo": "hatchling",
+      "loc": 7645,
+      "rate": 10686,
+      "time": 0.72
+    },
+    {
+      "rank": 445,
+      "repo": "filelock",
+      "loc": 5726,
+      "rate": 10584,
+      "time": 0.54
+    },
+    {
+      "rank": 446,
+      "repo": "log4js",
+      "loc": 4499,
+      "rate": 10498,
+      "time": 0.43
+    },
+    {
+      "rank": 447,
+      "repo": "python-discovery",
+      "loc": 6176,
+      "rate": 10486,
+      "time": 0.59
+    },
+    {
+      "rank": 448,
+      "repo": "@duckdb_node-api",
+      "loc": 10250,
+      "rate": 10467,
+      "time": 0.98
+    },
+    {
+      "rank": 449,
+      "repo": "h11",
+      "loc": 6468,
+      "rate": 10429,
+      "time": 0.62
+    },
+    {
+      "rank": 450,
+      "repo": "kiwisolver",
+      "loc": 13610,
+      "rate": 10400,
+      "time": 1.31
+    },
+    {
+      "rank": 451,
+      "repo": "@whatwg-node_node-fetch",
+      "loc": 6590,
+      "rate": 10341,
+      "time": 0.64
+    },
+    {
+      "rank": 452,
+      "repo": "@sentry_node-core",
+      "loc": 397,
+      "rate": 10292,
+      "time": 0.04
+    },
+    {
+      "rank": 453,
+      "repo": "node-loader",
+      "loc": 316,
+      "rate": 10069,
+      "time": 0.03
+    },
+    {
+      "rank": 454,
+      "repo": "jiter",
+      "loc": 7633,
+      "rate": 9977,
+      "time": 0.77
+    },
+    {
+      "rank": 455,
+      "repo": "python-patterns",
+      "loc": 5788,
+      "rate": 9948,
+      "time": 0.58
+    },
+    {
+      "rank": 456,
+      "repo": "awesome-cobol",
+      "loc": 407,
+      "rate": 9891,
+      "time": 0.04
+    },
+    {
+      "rank": 457,
+      "repo": "python-dateutil",
+      "loc": 15702,
+      "rate": 9757,
+      "time": 1.61
+    },
+    {
+      "rank": 458,
+      "repo": "language-cobol",
+      "loc": 628,
+      "rate": 9744,
+      "time": 0.06
+    },
+    {
+      "rank": 459,
+      "repo": "x86-bare-metal-examples",
+      "loc": 4177,
+      "rate": 9671,
+      "time": 0.43
+    },
+    {
+      "rank": 460,
+      "repo": "s3fs",
+      "loc": 9469,
+      "rate": 9658,
+      "time": 0.98
+    },
+    {
+      "rank": 461,
+      "repo": "diff-so-fancy",
+      "loc": 3262,
+      "rate": 9511,
+      "time": 0.34
+    },
+    {
+      "rank": 462,
+      "repo": "jeepney",
+      "loc": 4932,
+      "rate": 9468,
+      "time": 0.52
+    },
+    {
+      "rank": 463,
+      "repo": "Much-Assembly-Required",
+      "loc": 170921,
+      "rate": 9448,
+      "time": 18.09
+    },
+    {
+      "rank": 464,
+      "repo": "more-itertools",
+      "loc": 17371,
+      "rate": 9316,
+      "time": 1.86
+    },
+    {
+      "rank": 465,
+      "repo": "node-stream",
+      "loc": 2101,
+      "rate": 9262,
+      "time": 0.23
+    },
+    {
+      "rank": 466,
+      "repo": "pluggy",
+      "loc": 5265,
+      "rate": 9149,
+      "time": 0.58
+    },
+    {
+      "rank": 467,
+      "repo": "decorator",
+      "loc": 5056,
+      "rate": 9124,
+      "time": 0.55
+    },
+    {
+      "rank": 468,
+      "repo": "@opentelemetry_auto-instr...",
+      "loc": 332,
+      "rate": 9117,
+      "time": 0.04
+    },
+    {
+      "rank": 469,
+      "repo": "moment",
+      "loc": 322519,
+      "rate": 9095,
+      "time": 35.46
+    },
+    {
+      "rank": 470,
+      "repo": "google-cloud-core",
+      "loc": 4685,
+      "rate": 8986,
+      "time": 0.52
+    },
+    {
+      "rank": 471,
+      "repo": "pyopenssl",
+      "loc": 12951,
+      "rate": 8953,
+      "time": 1.45
+    },
+    {
+      "rank": 472,
+      "repo": "cics-java-jcics-samples",
+      "loc": 6463,
+      "rate": 8791,
+      "time": 0.74
+    },
+    {
+      "rank": 473,
+      "repo": "opentelemetry-instrumenta...",
+      "loc": 4517,
+      "rate": 8685,
+      "time": 0.52
+    },
+    {
+      "rank": 474,
+      "repo": "zigup",
+      "loc": 3213,
+      "rate": 8677,
+      "time": 0.37
+    },
+    {
+      "rank": 475,
+      "repo": "@flmngr_flmngr-server-node",
+      "loc": 394,
+      "rate": 8660,
+      "time": 0.05
+    },
+    {
+      "rank": 476,
+      "repo": "object-inspect",
+      "loc": 2532,
+      "rate": 8578,
+      "time": 0.3
+    },
+    {
+      "rank": 477,
+      "repo": "cachetools",
+      "loc": 4548,
+      "rate": 8511,
+      "time": 0.53
+    },
+    {
+      "rank": 478,
+      "repo": "node-stdlib-browser",
+      "loc": 5486,
+      "rate": 8504,
+      "time": 0.65
+    },
+    {
+      "rank": 479,
+      "repo": "wheel",
+      "loc": 3980,
+      "rate": 8473,
+      "time": 0.47
+    },
+    {
+      "rank": 480,
+      "repo": "@azure_msal-node",
+      "loc": 25891,
+      "rate": 8344,
+      "time": 3.1
+    },
+    {
+      "rank": 481,
+      "repo": "orjson",
+      "loc": 586501,
+      "rate": 8299,
+      "time": 70.67
+    },
+    {
+      "rank": 482,
+      "repo": "platformdirs",
+      "loc": 4091,
+      "rate": 8227,
+      "time": 0.5
+    },
+    {
+      "rank": 483,
+      "repo": "PowerToys",
+      "loc": 630919,
+      "rate": 8191,
+      "time": 77.03
+    },
+    {
+      "rank": 484,
+      "repo": "browserstack-node-sdk",
+      "loc": 8811,
+      "rate": 8108,
+      "time": 1.09
+    },
+    {
+      "rank": 485,
+      "repo": "python-dotenv",
+      "loc": 4151,
+      "rate": 8096,
+      "time": 0.51
+    },
+    {
+      "rank": 486,
+      "repo": "importlib-metadata",
+      "loc": 4018,
+      "rate": 7982,
+      "time": 0.5
+    },
+    {
+      "rank": 487,
+      "repo": "cobol-samples",
+      "loc": 2719,
+      "rate": 7942,
+      "time": 0.34
+    },
+    {
+      "rank": 488,
+      "repo": "node-version",
+      "loc": 236,
+      "rate": 7842,
+      "time": 0.03
+    },
+    {
+      "rank": 489,
+      "repo": "BareMetal-OS",
+      "loc": 1204,
+      "rate": 7797,
+      "time": 0.15
+    },
+    {
+      "rank": 490,
+      "repo": "zECS",
+      "loc": 6436,
+      "rate": 7550,
+      "time": 0.85
+    },
+    {
+      "rank": 491,
+      "repo": "@launchdarkly_openfeature...",
+      "loc": 430,
+      "rate": 7516,
+      "time": 0.06
+    },
+    {
+      "rank": 492,
+      "repo": "tenacity",
+      "loc": 5278,
+      "rate": 7502,
+      "time": 0.7
+    },
+    {
+      "rank": 493,
+      "repo": "cobol-unit-test",
+      "loc": 12202,
+      "rate": 7477,
+      "time": 1.63
+    },
+    {
+      "rank": 494,
+      "repo": "defusedxml",
+      "loc": 5868,
+      "rate": 7348,
+      "time": 0.8
+    },
+    {
+      "rank": 495,
+      "repo": "CICS-Cobol",
+      "loc": 2387,
+      "rate": 7293,
+      "time": 0.33
+    },
+    {
+      "rank": 496,
+      "repo": "poop",
+      "loc": 1003,
+      "rate": 7278,
+      "time": 0.14
+    },
+    {
+      "rank": 497,
+      "repo": "keyring",
+      "loc": 3517,
+      "rate": 7249,
+      "time": 0.49
+    },
+    {
+      "rank": 498,
+      "repo": "node-linux-x64",
+      "loc": 126862,
+      "rate": 7246,
+      "time": 17.51
+    },
+    {
+      "rank": 499,
+      "repo": "actix-web",
+      "loc": 93227,
+      "rate": 7216,
+      "time": 12.92
+    },
+    {
+      "rank": 500,
+      "repo": "vscode-languageserver-types",
+      "loc": 10865,
+      "rate": 7216,
+      "time": 1.51
+    },
+    {
+      "rank": 501,
+      "repo": "rsa",
+      "loc": 3078,
+      "rate": 7145,
+      "time": 0.43
+    },
+    {
+      "rank": 502,
+      "repo": "rpds-py",
+      "loc": 3635,
+      "rate": 7139,
+      "time": 0.51
+    },
+    {
+      "rank": 503,
+      "repo": "requests-oauthlib",
+      "loc": 3619,
+      "rate": 6938,
+      "time": 0.52
+    },
+    {
+      "rank": 504,
+      "repo": "msgpack",
+      "loc": 5947,
+      "rate": 6863,
+      "time": 0.87
+    },
+    {
+      "rank": 505,
+      "repo": "pytest-cov",
+      "loc": 3834,
+      "rate": 6822,
+      "time": 0.56
+    },
+    {
+      "rank": 506,
+      "repo": "vscode-languageserver",
+      "loc": 3643,
+      "rate": 6818,
+      "time": 0.53
+    },
+    {
+      "rank": 507,
+      "repo": "node-red-node-ui-table",
+      "loc": 26060,
+      "rate": 6797,
+      "time": 3.83
+    },
+    {
+      "rank": 508,
+      "repo": "exceptiongroup",
+      "loc": 3258,
+      "rate": 6777,
+      "time": 0.48
+    },
+    {
+      "rank": 509,
+      "repo": "deprecated",
+      "loc": 3410,
+      "rate": 6763,
+      "time": 0.5
+    },
+    {
+      "rank": 510,
+      "repo": "laravel",
+      "loc": 2205,
+      "rate": 6747,
+      "time": 0.33
+    },
+    {
+      "rank": 511,
+      "repo": "tcpip_historical",
+      "loc": 23080,
+      "rate": 6738,
+      "time": 3.43
+    },
+    {
+      "rank": 512,
+      "repo": "cics-async-api-credit-car...",
+      "loc": 2379,
+      "rate": 6638,
+      "time": 0.36
+    },
+    {
+      "rank": 513,
+      "repo": "sortedcontainers",
+      "loc": 4340,
+      "rate": 6587,
+      "time": 0.66
+    },
+    {
+      "rank": 514,
+      "repo": "node-opcua-crypto",
+      "loc": 207,
+      "rate": 6554,
+      "time": 0.03
+    },
+    {
+      "rank": 515,
+      "repo": "watchfiles",
+      "loc": 3658,
+      "rate": 6498,
+      "time": 0.56
+    },
+    {
+      "rank": 516,
+      "repo": "distro",
+      "loc": 5228,
+      "rate": 6399,
+      "time": 0.82
+    },
+    {
+      "rank": 517,
+      "repo": "email-validator",
+      "loc": 3292,
+      "rate": 6386,
+      "time": 0.52
+    },
+    {
+      "rank": 518,
+      "repo": "voyager",
+      "loc": 3014,
+      "rate": 6355,
+      "time": 0.47
+    },
+    {
+      "rank": 519,
+      "repo": "opentelemetry-proto",
+      "loc": 3030,
+      "rate": 6272,
+      "time": 0.48
+    },
+    {
+      "rank": 520,
+      "repo": "@opentelemetry_sdk-trace-...",
+      "loc": 196,
+      "rate": 6223,
+      "time": 0.03
+    },
+    {
+      "rank": 521,
+      "repo": "typing-inspection",
+      "loc": 2681,
+      "rate": 6169,
+      "time": 0.43
+    },
+    {
+      "rank": 522,
+      "repo": "HelloSilicon",
+      "loc": 4520,
+      "rate": 6160,
+      "time": 0.73
+    },
+    {
+      "rank": 523,
+      "repo": "@xmldom_is-dom-node",
+      "loc": 184,
+      "rate": 6140,
+      "time": 0.03
+    },
+    {
+      "rank": 524,
+      "repo": "isodate",
+      "loc": 2645,
+      "rate": 6113,
+      "time": 0.43
+    },
+    {
+      "rank": 525,
+      "repo": "@sentry_node",
+      "loc": 211,
+      "rate": 6085,
+      "time": 0.03
+    },
+    {
+      "rank": 526,
+      "repo": "@hapi_hoek",
+      "loc": 2321,
+      "rate": 6084,
+      "time": 0.38
+    },
+    {
+      "rank": 527,
+      "repo": "python-multipart",
+      "loc": 4049,
+      "rate": 6068,
+      "time": 0.67
+    },
+    {
+      "rank": 528,
+      "repo": "lazy",
+      "loc": 1464,
+      "rate": 6018,
+      "time": 0.24
+    },
+    {
+      "rank": 529,
+      "repo": "@segment_analytics-node",
+      "loc": 1959,
+      "rate": 5992,
+      "time": 0.33
+    },
+    {
+      "rank": 530,
+      "repo": "ptyprocess",
+      "loc": 2341,
+      "rate": 5992,
+      "time": 0.39
+    },
+    {
+      "rank": 531,
+      "repo": "css_doom_pure",
+      "loc": 11271,
+      "rate": 5881,
+      "time": 1.92
+    },
+    {
+      "rank": 532,
+      "repo": "sse-starlette",
+      "loc": 2625,
+      "rate": 5860,
+      "time": 0.45
+    },
+    {
+      "rank": 533,
+      "repo": "alphafold_2018",
+      "loc": 5049,
+      "rate": 5804,
+      "time": 0.87
+    },
+    {
+      "rank": 534,
+      "repo": "@node-red_editor-client",
+      "loc": 108766,
+      "rate": 5794,
+      "time": 18.77
+    },
+    {
+      "rank": 535,
+      "repo": "rollup-plugin-polyfill-node",
+      "loc": 168,
+      "rate": 5758,
+      "time": 0.03
+    },
+    {
+      "rank": 536,
+      "repo": "node-cleanup",
+      "loc": 1612,
+      "rate": 5713,
+      "time": 0.28
+    },
+    {
+      "rank": 537,
+      "repo": "yauzl",
+      "loc": 2193,
+      "rate": 5657,
+      "time": 0.39
+    },
+    {
+      "rank": 538,
+      "repo": "zopeneditor_compilers",
+      "loc": 1018,
+      "rate": 5655,
+      "time": 0.18
+    },
+    {
+      "rank": 539,
+      "repo": "@rudderstack_rudder-sdk-node",
+      "loc": 3342,
+      "rate": 5640,
+      "time": 0.59
+    },
+    {
+      "rank": 540,
+      "repo": "node-sql-parser",
+      "loc": 5189,
+      "rate": 5582,
+      "time": 0.93
+    },
+    {
+      "rank": 541,
+      "repo": "@mergeapi_merge-node-client",
+      "loc": 122108,
+      "rate": 5576,
+      "time": 21.9
+    },
+    {
+      "rank": 542,
+      "repo": "@toruslabs_fetch-node-det...",
+      "loc": 164,
+      "rate": 5542,
+      "time": 0.03
+    },
+    {
+      "rank": 543,
+      "repo": "propcache",
+      "loc": 2445,
+      "rate": 5480,
+      "time": 0.45
+    },
+    {
+      "rank": 544,
+      "repo": "jmespath",
+      "loc": 2630,
+      "rate": 5424,
+      "time": 0.48
+    },
+    {
+      "rank": 545,
+      "repo": "compilers",
+      "loc": 894,
+      "rate": 5327,
+      "time": 0.17
+    },
+    {
+      "rank": 546,
+      "repo": "@rolldown_plugin-node-pol...",
+      "loc": 168,
+      "rate": 5320,
+      "time": 0.03
+    },
+    {
+      "rank": 547,
+      "repo": "hyper",
+      "loc": 38760,
+      "rate": 5257,
+      "time": 7.37
+    },
+    {
+      "rank": 548,
+      "repo": "node-schedule",
+      "loc": 1210,
+      "rate": 5234,
+      "time": 0.23
+    },
+    {
+      "rank": 549,
+      "repo": "node-api-headers",
+      "loc": 1975,
+      "rate": 5198,
+      "time": 0.38
+    },
+    {
+      "rank": 550,
+      "repo": "@snowplow_node-tracker",
+      "loc": 148,
+      "rate": 5154,
+      "time": 0.03
+    },
+    {
+      "rank": 551,
+      "repo": "pn",
+      "loc": 1254,
+      "rate": 5099,
+      "time": 0.25
+    },
+    {
+      "rank": 552,
+      "repo": "node-cache",
+      "loc": 1899,
+      "rate": 5091,
+      "time": 0.37
+    },
+    {
+      "rank": 553,
+      "repo": "@node-minify_utils",
+      "loc": 147,
+      "rate": 5081,
+      "time": 0.03
+    },
+    {
+      "rank": 554,
+      "repo": "@node-red_util",
+      "loc": 2195,
+      "rate": 5043,
+      "time": 0.44
+    },
+    {
+      "rank": 555,
+      "repo": "@node-red_registry",
+      "loc": 3991,
+      "rate": 5026,
+      "time": 0.79
+    },
+    {
+      "rank": 556,
+      "repo": "serde",
+      "loc": 44685,
+      "rate": 5021,
+      "time": 8.9
+    },
+    {
+      "rank": 557,
+      "repo": "platform_dalvik",
+      "loc": 311759,
+      "rate": 4998,
+      "time": 62.38
+    },
+    {
+      "rank": 558,
+      "repo": "frozenlist",
+      "loc": 2330,
+      "rate": 4958,
+      "time": 0.47
+    },
+    {
+      "rank": 559,
+      "repo": "node-fzf",
+      "loc": 1568,
+      "rate": 4920,
+      "time": 0.32
+    },
+    {
+      "rank": 560,
+      "repo": "customerio-node",
+      "loc": 1464,
+      "rate": 4909,
+      "time": 0.3
+    },
+    {
+      "rank": 561,
+      "repo": "code4z",
+      "loc": 343,
+      "rate": 4900,
+      "time": 0.07
+    },
+    {
+      "rank": 562,
+      "repo": "aiohappyeyeballs",
+      "loc": 3330,
+      "rate": 4852,
+      "time": 0.69
+    },
+    {
+      "rank": 563,
+      "repo": "pytz",
+      "loc": 4555,
+      "rate": 4781,
+      "time": 0.95
+    },
+    {
+      "rank": 564,
+      "repo": "six",
+      "loc": 2843,
+      "rate": 4763,
+      "time": 0.6
+    },
+    {
+      "rank": 565,
+      "repo": "node-abi",
+      "loc": 714,
+      "rate": 4756,
+      "time": 0.15
+    },
+    {
+      "rank": 566,
+      "repo": "cobol-dialect-template",
+      "loc": 2042,
+      "rate": 4727,
+      "time": 0.43
+    },
+    {
+      "rank": 567,
+      "repo": "pg-pool",
+      "loc": 934,
+      "rate": 4660,
+      "time": 0.2
+    },
+    {
+      "rank": 568,
+      "repo": "idna",
+      "loc": 2109,
+      "rate": 4612,
+      "time": 0.46
+    },
+    {
+      "rank": 569,
+      "repo": "types-requests",
+      "loc": 1847,
+      "rate": 4550,
+      "time": 0.41
+    },
+    {
+      "rank": 570,
+      "repo": "Correios-Brasil",
+      "loc": 1590,
+      "rate": 4544,
+      "time": 0.35
+    },
+    {
+      "rank": 571,
+      "repo": "tzdata",
+      "loc": 2104,
+      "rate": 4524,
+      "time": 0.47
+    },
+    {
+      "rank": 572,
+      "repo": "batch_test_reports",
+      "loc": 239,
+      "rate": 4505,
+      "time": 0.05
+    },
+    {
+      "rank": 573,
+      "repo": "itsdangerous",
+      "loc": 1896,
+      "rate": 4457,
+      "time": 0.43
+    },
+    {
+      "rank": 574,
+      "repo": "@ledgerhq_hw-transport-no...",
+      "loc": 1906,
+      "rate": 4440,
+      "time": 0.43
+    },
+    {
+      "rank": 575,
+      "repo": "keystone",
+      "loc": 10260,
+      "rate": 4430,
+      "time": 2.32
+    },
+    {
+      "rank": 576,
+      "repo": "port_rust_lidoom",
+      "loc": 925,
+      "rate": 4429,
+      "time": 0.21
+    },
+    {
+      "rank": 577,
+      "repo": "@nx_node",
+      "loc": 2375,
+      "rate": 4360,
+      "time": 0.54
+    },
+    {
+      "rank": 578,
+      "repo": "node-static",
+      "loc": 1318,
+      "rate": 4358,
+      "time": 0.3
+    },
+    {
+      "rank": 579,
+      "repo": "alacritty",
+      "loc": 43306,
+      "rate": 4346,
+      "time": 9.96
+    },
+    {
+      "rank": 580,
+      "repo": "zipp",
+      "loc": 1876,
+      "rate": 4279,
+      "time": 0.44
+    },
+    {
+      "rank": 581,
+      "repo": "@sveltejs_adapter-node",
+      "loc": 2205,
+      "rate": 4245,
+      "time": 0.52
+    },
+    {
+      "rank": 582,
+      "repo": "xmlhttprequest-ssl",
+      "loc": 1328,
+      "rate": 4233,
+      "time": 0.31
+    },
+    {
+      "rank": 583,
+      "repo": "@ledgerhq_hw-transport-no...",
+      "loc": 1795,
+      "rate": 4225,
+      "time": 0.42
+    },
+    {
+      "rank": 584,
+      "repo": "typing-extensions",
+      "loc": 14356,
+      "rate": 4103,
+      "time": 3.5
+    },
+    {
+      "rank": 585,
+      "repo": "@types_node-forge",
+      "loc": 1725,
+      "rate": 4041,
+      "time": 0.43
+    },
+    {
+      "rank": 586,
+      "repo": "FPS.cob",
+      "loc": 3402,
+      "rate": 4021,
+      "time": 0.85
+    },
+    {
+      "rank": 587,
+      "repo": "threadpoolctl",
+      "loc": 1672,
+      "rate": 4004,
+      "time": 0.42
+    },
+    {
+      "rank": 588,
+      "repo": "@jsonjoy.com_fs-core",
+      "loc": 1980,
+      "rate": 3988,
+      "time": 0.5
+    },
+    {
+      "rank": 589,
+      "repo": "chartjs-node-canvas",
+      "loc": 1024,
+      "rate": 3967,
+      "time": 0.26
+    },
+    {
+      "rank": 590,
+      "repo": "Z-SMS-Gateway",
+      "loc": 2273,
+      "rate": 3914,
+      "time": 0.58
+    },
+    {
+      "rank": 591,
+      "repo": "@slack_logger",
+      "loc": 111,
+      "rate": 3913,
+      "time": 0.03
+    },
+    {
+      "rank": 592,
+      "repo": "webbol",
+      "loc": 1217,
+      "rate": 3911,
+      "time": 0.31
+    },
+    {
+      "rank": 593,
+      "repo": "@node-minify_terser",
+      "loc": 107,
+      "rate": 3852,
+      "time": 0.03
+    },
+    {
+      "rank": 594,
+      "repo": "dom-serialize",
+      "loc": 858,
+      "rate": 3791,
+      "time": 0.23
+    },
+    {
+      "rank": 595,
+      "repo": "slack-node",
+      "loc": 612,
+      "rate": 3748,
+      "time": 0.16
+    },
+    {
+      "rank": 596,
+      "repo": "jaraco-functools",
+      "loc": 1388,
+      "rate": 3723,
+      "time": 0.37
+    },
+    {
+      "rank": 597,
+      "repo": "@node-minify_core",
+      "loc": 101,
+      "rate": 3666,
+      "time": 0.03
+    },
+    {
+      "rank": 598,
+      "repo": "opentelemetry-exporter-ot...",
+      "loc": 3899,
+      "rate": 3660,
+      "time": 1.07
+    },
+    {
+      "rank": 599,
+      "repo": "check-node-version",
+      "loc": 1018,
+      "rate": 3629,
+      "time": 0.28
+    },
+    {
+      "rank": 600,
+      "repo": "node-jq",
+      "loc": 1278,
+      "rate": 3629,
+      "time": 0.35
+    },
+    {
+      "rank": 601,
+      "repo": "redox",
+      "loc": 15808,
+      "rate": 3626,
+      "time": 4.36
+    },
+    {
+      "rank": 602,
+      "repo": "@node-ipc_js-queue",
+      "loc": 452,
+      "rate": 3533,
+      "time": 0.13
+    },
+    {
+      "rank": 603,
+      "repo": "opentelemetry-exporter-ot...",
+      "loc": 3391,
+      "rate": 3518,
+      "time": 0.96
+    },
+    {
+      "rank": 604,
+      "repo": "xmlhttprequest",
+      "loc": 702,
+      "rate": 3513,
+      "time": 0.2
+    },
+    {
+      "rank": 605,
+      "repo": "Db2-zOS-samples",
+      "loc": 652,
+      "rate": 3509,
+      "time": 0.19
+    },
+    {
+      "rank": 606,
+      "repo": "zopeneditor-sample",
+      "loc": 3653,
+      "rate": 3498,
+      "time": 1.04
+    },
+    {
+      "rank": 607,
+      "repo": "acorn-node",
+      "loc": 641,
+      "rate": 3493,
+      "time": 0.18
+    },
+    {
+      "rank": 608,
+      "repo": "cobol-on-wheelchair",
+      "loc": 927,
+      "rate": 3492,
+      "time": 0.27
+    },
+    {
+      "rank": 609,
+      "repo": "ini",
+      "loc": 508,
+      "rate": 3491,
+      "time": 0.15
+    },
+    {
+      "rank": 610,
+      "repo": "aiosignal",
+      "loc": 1168,
+      "rate": 3474,
+      "time": 0.34
+    },
+    {
+      "rank": 611,
+      "repo": "@opentelemetry_instrument...",
+      "loc": 399,
+      "rate": 3471,
+      "time": 0.11
+    },
+    {
+      "rank": 612,
+      "repo": "jsonschema-specifications",
+      "loc": 1252,
+      "rate": 3464,
+      "time": 0.36
+    },
+    {
+      "rank": 613,
+      "repo": "tools-data_structures-mac...",
+      "loc": 2287,
+      "rate": 3449,
+      "time": 0.66
+    },
+    {
+      "rank": 614,
+      "repo": "opentelemetry-exporter-ot...",
+      "loc": 2666,
+      "rate": 3389,
+      "time": 0.79
+    },
+    {
+      "rank": 615,
+      "repo": "blinker",
+      "loc": 1318,
+      "rate": 3343,
+      "time": 0.39
+    },
+    {
+      "rank": 616,
+      "repo": "node-exports-info",
+      "loc": 1233,
+      "rate": 3309,
+      "time": 0.37
+    },
+    {
+      "rank": 617,
+      "repo": "trove-classifiers",
+      "loc": 1323,
+      "rate": 3296,
+      "time": 0.4
+    },
+    {
+      "rank": 618,
+      "repo": "init-package-json",
+      "loc": 558,
+      "rate": 3286,
+      "time": 0.17
+    },
+    {
+      "rank": 619,
+      "repo": "util.promisify",
+      "loc": 577,
+      "rate": 3280,
+      "time": 0.18
+    },
+    {
+      "rank": 620,
+      "repo": "editables",
+      "loc": 995,
+      "rate": 3279,
+      "time": 0.3
+    },
+    {
+      "rank": 621,
+      "repo": "iniconfig",
+      "loc": 1150,
+      "rate": 3203,
+      "time": 0.36
+    },
+    {
+      "rank": 622,
+      "repo": "lazystream",
+      "loc": 529,
+      "rate": 3192,
+      "time": 0.17
+    },
+    {
+      "rank": 623,
+      "repo": "annotated-types",
+      "loc": 1217,
+      "rate": 3189,
+      "time": 0.38
+    },
+    {
+      "rank": 624,
+      "repo": "tomli",
+      "loc": 1178,
+      "rate": 3124,
+      "time": 0.38
+    },
+    {
+      "rank": 625,
+      "repo": "tunnel",
+      "loc": 518,
+      "rate": 3118,
+      "time": 0.17
+    },
+    {
+      "rank": 626,
+      "repo": "et-xmlfile",
+      "loc": 1172,
+      "rate": 3109,
+      "time": 0.38
+    },
+    {
+      "rank": 627,
+      "repo": "node-addon-api",
+      "loc": 12019,
+      "rate": 3042,
+      "time": 3.95
+    },
+    {
+      "rank": 628,
+      "repo": "@reactflow_node-toolbar",
+      "loc": 80,
+      "rate": 2977,
+      "time": 0.03
+    },
+    {
+      "rank": 629,
+      "repo": "node-red-vue",
+      "loc": 750,
+      "rate": 2949,
+      "time": 0.25
+    },
+    {
+      "rank": 630,
+      "repo": "@types_node-sass",
+      "loc": 573,
+      "rate": 2905,
+      "time": 0.2
+    },
+    {
+      "rank": 631,
+      "repo": "gatsby-node-helpers",
+      "loc": 469,
+      "rate": 2902,
+      "time": 0.16
+    },
+    {
+      "rank": 632,
+      "repo": "Cisp",
+      "loc": 1036,
+      "rate": 2894,
+      "time": 0.36
+    },
+    {
+      "rank": 633,
+      "repo": "colorama",
+      "loc": 2041,
+      "rate": 2840,
+      "time": 0.72
+    },
+    {
+      "rank": 634,
+      "repo": "unist-util-is",
+      "loc": 877,
+      "rate": 2838,
+      "time": 0.31
+    },
+    {
+      "rank": 635,
+      "repo": "html5-boilerplate",
+      "loc": 1820,
+      "rate": 2830,
+      "time": 0.64
+    },
+    {
+      "rank": 636,
+      "repo": "@lydell_node-pty-linux-x64",
+      "loc": 712,
+      "rate": 2800,
+      "time": 0.25
+    },
+    {
+      "rank": 637,
+      "repo": "http-parser-js",
+      "loc": 838,
+      "rate": 2763,
+      "time": 0.3
+    },
+    {
+      "rank": 638,
+      "repo": "touch",
+      "loc": 417,
+      "rate": 2727,
+      "time": 0.15
+    },
+    {
+      "rank": 639,
+      "repo": "broccoli-node-info",
+      "loc": 462,
+      "rate": 2710,
+      "time": 0.17
+    },
+    {
+      "rank": 640,
+      "repo": "bindings",
+      "loc": 373,
+      "rate": 2688,
+      "time": 0.14
+    },
+    {
+      "rank": 641,
+      "repo": "jaraco-context",
+      "loc": 821,
+      "rate": 2663,
+      "time": 0.31
+    },
+    {
+      "rank": 642,
+      "repo": "util-promisify",
+      "loc": 452,
+      "rate": 2659,
+      "time": 0.17
+    },
+    {
+      "rank": 643,
+      "repo": "node-statsd",
+      "loc": 385,
+      "rate": 2648,
+      "time": 0.15
+    },
+    {
+      "rank": 644,
+      "repo": "node-gyp-build",
+      "loc": 437,
+      "rate": 2610,
+      "time": 0.17
+    },
+    {
+      "rank": 645,
+      "repo": "string_decoder",
+      "loc": 379,
+      "rate": 2578,
+      "time": 0.15
+    },
+    {
+      "rank": 646,
+      "repo": "@tsconfig_node16",
+      "loc": 71,
+      "rate": 2569,
+      "time": 0.03
+    },
+    {
+      "rank": 647,
+      "repo": "@tsconfig_node14",
+      "loc": 71,
+      "rate": 2566,
+      "time": 0.03
+    },
+    {
+      "rank": 648,
+      "repo": "fetch-blob",
+      "loc": 714,
+      "rate": 2545,
+      "time": 0.28
+    },
+    {
+      "rank": 649,
+      "repo": "@tsconfig_node12",
+      "loc": 71,
+      "rate": 2542,
+      "time": 0.03
+    },
+    {
+      "rank": 650,
+      "repo": "node-gyp-build-optional-p...",
+      "loc": 447,
+      "rate": 2532,
+      "time": 0.18
+    },
+    {
+      "rank": 651,
+      "repo": "markupsafe",
+      "loc": 1392,
+      "rate": 2520,
+      "time": 0.55
+    },
+    {
+      "rank": 652,
+      "repo": "babel-plugin-dynamic-impo...",
+      "loc": 363,
+      "rate": 2505,
+      "time": 0.14
+    },
+    {
+      "rank": 653,
+      "repo": "node-source-walk",
+      "loc": 314,
+      "rate": 2499,
+      "time": 0.13
+    },
+    {
+      "rank": 654,
+      "repo": "@tsconfig_node10",
+      "loc": 69,
+      "rate": 2493,
+      "time": 0.03
+    },
+    {
+      "rank": 655,
+      "repo": "@textlint_ast-node-types",
+      "loc": 988,
+      "rate": 2474,
+      "time": 0.4
+    },
+    {
+      "rank": 656,
+      "repo": "formdata-polyfill",
+      "loc": 685,
+      "rate": 2471,
+      "time": 0.28
+    },
+    {
+      "rank": 657,
+      "repo": "simple-lru-cache",
+      "loc": 391,
+      "rate": 2436,
+      "time": 0.16
+    },
+    {
+      "rank": 658,
+      "repo": "@octokit_graphql",
+      "loc": 817,
+      "rate": 2423,
+      "time": 0.34
+    },
+    {
+      "rank": 659,
+      "repo": "@swc-node_register",
+      "loc": 1100,
+      "rate": 2399,
+      "time": 0.46
+    },
+    {
+      "rank": 660,
+      "repo": "cross-fetch",
+      "loc": 320,
+      "rate": 2381,
+      "time": 0.13
+    },
+    {
+      "rank": 661,
+      "repo": "jaraco-classes",
+      "loc": 653,
+      "rate": 2369,
+      "time": 0.28
+    },
+    {
+      "rank": 662,
+      "repo": "unist-util-find-after",
+      "loc": 516,
+      "rate": 2325,
+      "time": 0.22
+    },
+    {
+      "rank": 663,
+      "repo": "smmap",
+      "loc": 1740,
+      "rate": 2303,
+      "time": 0.76
+    },
+    {
+      "rank": 664,
+      "repo": "cobol-is-fun",
+      "loc": 674,
+      "rate": 2271,
+      "time": 0.3
+    },
+    {
+      "rank": 665,
+      "repo": "iwubi",
+      "loc": 801,
+      "rate": 2250,
+      "time": 0.36
+    },
+    {
+      "rank": 666,
+      "repo": "@types_node-jose",
+      "loc": 403,
+      "rate": 2206,
+      "time": 0.18
+    },
+    {
+      "rank": 667,
+      "repo": "async-timeout",
+      "loc": 732,
+      "rate": 2200,
+      "time": 0.33
+    },
+    {
+      "rank": 668,
+      "repo": "port_rust_doomgeneric",
+      "loc": 264,
+      "rate": 2196,
+      "time": 0.12
+    },
+    {
+      "rank": 669,
+      "repo": "node-hook",
+      "loc": 286,
+      "rate": 2180,
+      "time": 0.13
+    },
+    {
+      "rank": 670,
+      "repo": "raf",
+      "loc": 280,
+      "rate": 2170,
+      "time": 0.13
+    },
+    {
+      "rank": 671,
+      "repo": "@tiptap_extension-node-range",
+      "loc": 506,
+      "rate": 2165,
+      "time": 0.23
+    },
+    {
+      "rank": 672,
+      "repo": "bcrypt",
+      "loc": 883,
+      "rate": 2162,
+      "time": 0.41
+    },
+    {
+      "rank": 673,
+      "repo": "@types_node-fetch",
+      "loc": 373,
+      "rate": 2128,
+      "time": 0.18
+    },
+    {
+      "rank": 674,
+      "repo": "mdast-util-to-string",
+      "loc": 448,
+      "rate": 2087,
+      "time": 0.21
+    },
+    {
+      "rank": 675,
+      "repo": "unist-util-position",
+      "loc": 467,
+      "rate": 2085,
+      "time": 0.22
+    },
+    {
+      "rank": 676,
+      "repo": "react-remove-scroll",
+      "loc": 276,
+      "rate": 2068,
+      "time": 0.13
+    },
+    {
+      "rank": 677,
+      "repo": "node-vibrant",
+      "loc": 312,
+      "rate": 2056,
+      "time": 0.15
+    },
+    {
+      "rank": 678,
+      "repo": "Adafruit_CircuitPython_Bu...",
+      "loc": 1441,
+      "rate": 2033,
+      "time": 0.71
+    },
+    {
+      "rank": 679,
+      "repo": "node-abort-controller",
+      "loc": 534,
+      "rate": 2021,
+      "time": 0.26
+    },
+    {
+      "rank": 680,
+      "repo": "@expo_rudder-sdk-node",
+      "loc": 753,
+      "rate": 2019,
+      "time": 0.37
+    },
+    {
+      "rank": 681,
+      "repo": "@pollyjs_adapter-node-http",
+      "loc": 548,
+      "rate": 2008,
+      "time": 0.27
+    },
+    {
+      "rank": 682,
+      "repo": "@docknetwork_node-types",
+      "loc": 54,
+      "rate": 2003,
+      "time": 0.03
+    },
+    {
+      "rank": 683,
+      "repo": "learning-cobol",
+      "loc": 406,
+      "rate": 1989,
+      "time": 0.2
+    },
+    {
+      "rank": 684,
+      "repo": "pg-types",
+      "loc": 517,
+      "rate": 1941,
+      "time": 0.27
+    },
+    {
+      "rank": 685,
+      "repo": "mdurl",
+      "loc": 567,
+      "rate": 1938,
+      "time": 0.29
+    },
+    {
+      "rank": 686,
+      "repo": "cics-async-fetch-variatio...",
+      "loc": 393,
+      "rate": 1916,
+      "time": 0.21
+    },
+    {
+      "rank": 687,
+      "repo": "hash_table_zos_asm",
+      "loc": 6461,
+      "rate": 1902,
+      "time": 3.4
+    },
+    {
+      "rank": 688,
+      "repo": "@sentry-internal_node-cpu...",
+      "loc": 1716,
+      "rate": 1882,
+      "time": 0.91
+    },
+    {
+      "rank": 689,
+      "repo": "shellingham",
+      "loc": 568,
+      "rate": 1879,
+      "time": 0.3
+    },
+    {
+      "rank": 690,
+      "repo": "git-node-fs",
+      "loc": 253,
+      "rate": 1845,
+      "time": 0.14
+    },
+    {
+      "rank": 691,
+      "repo": "google-crc32c",
+      "loc": 885,
+      "rate": 1824,
+      "time": 0.49
+    },
+    {
+      "rank": 692,
+      "repo": "@aws-sdk_util-user-agent-...",
+      "loc": 625,
+      "rate": 1819,
+      "time": 0.34
+    },
+    {
+      "rank": 693,
+      "repo": "node-fetch-retry",
+      "loc": 247,
+      "rate": 1805,
+      "time": 0.14
+    },
+    {
+      "rank": 694,
+      "repo": "@node-llama-cpp_linux-x64...",
+      "loc": 51,
+      "rate": 1801,
+      "time": 0.03
+    },
+    {
+      "rank": 695,
+      "repo": "@types_node-schedule",
+      "loc": 285,
+      "rate": 1799,
+      "time": 0.16
+    },
+    {
+      "rank": 696,
+      "repo": "node-libs-browser",
+      "loc": 250,
+      "rate": 1793,
+      "time": 0.14
+    },
+    {
+      "rank": 697,
+      "repo": "supports-preserve-symlink...",
+      "loc": 219,
+      "rate": 1777,
+      "time": 0.12
+    },
+    {
+      "rank": 698,
+      "repo": "@rspack_binding-linux-x64...",
+      "loc": 47,
+      "rate": 1742,
+      "time": 0.03
+    },
+    {
+      "rank": 699,
+      "repo": "@rspack_binding-linux-x64...",
+      "loc": 47,
+      "rate": 1737,
+      "time": 0.03
+    },
+    {
+      "rank": 700,
+      "repo": "node-opcua-pki",
+      "loc": 322,
+      "rate": 1735,
+      "time": 0.19
+    },
+    {
+      "rank": 701,
+      "repo": "mypy-extensions",
+      "loc": 471,
+      "rate": 1710,
+      "time": 0.28
+    },
+    {
+      "rank": 702,
+      "repo": "@types_node-rsa",
+      "loc": 290,
+      "rate": 1700,
+      "time": 0.17
+    },
+    {
+      "rank": 703,
+      "repo": "@nangohq_node",
+      "loc": 44,
+      "rate": 1689,
+      "time": 0.03
+    },
+    {
+      "rank": 704,
+      "repo": "methods",
+      "loc": 189,
+      "rate": 1668,
+      "time": 0.11
+    },
+    {
+      "rank": 705,
+      "repo": "node-zip",
+      "loc": 251,
+      "rate": 1663,
+      "time": 0.15
+    },
+    {
+      "rank": 706,
+      "repo": "secretstorage",
+      "loc": 1588,
+      "rate": 1658,
+      "time": 0.96
+    },
+    {
+      "rank": 707,
+      "repo": "cash-account-cobol",
+      "loc": 495,
+      "rate": 1628,
+      "time": 0.3
+    },
+    {
+      "rank": 708,
+      "repo": "@node-llama-cpp_linux-arm64",
+      "loc": 52,
+      "rate": 1611,
+      "time": 0.03
+    },
+    {
+      "rank": 709,
+      "repo": "@node-llama-cpp_linux-armv7l",
+      "loc": 52,
+      "rate": 1600,
+      "time": 0.03
+    },
+    {
+      "rank": 710,
+      "repo": "renderkid",
+      "loc": 249,
+      "rate": 1525,
+      "time": 0.16
+    },
+    {
+      "rank": 711,
+      "repo": "grpcio-status",
+      "loc": 370,
+      "rate": 1524,
+      "time": 0.24
+    },
+    {
+      "rank": 712,
+      "repo": "@pollyjs_node-server",
+      "loc": 369,
+      "rate": 1509,
+      "time": 0.24
+    },
+    {
+      "rank": 713,
+      "repo": "@types_node-notifier",
+      "loc": 253,
+      "rate": 1507,
+      "time": 0.17
+    },
+    {
+      "rank": 714,
+      "repo": "@lydell_node-pty",
+      "loc": 343,
+      "rate": 1495,
+      "time": 0.23
+    },
+    {
+      "rank": 715,
+      "repo": "@aws-sdk_eventstream-hand...",
+      "loc": 431,
+      "rate": 1493,
+      "time": 0.29
+    },
+    {
+      "rank": 716,
+      "repo": "why-is-node-running",
+      "loc": 337,
+      "rate": 1475,
+      "time": 0.23
+    },
+    {
+      "rank": 717,
+      "repo": "@types_node-statsd",
+      "loc": 234,
+      "rate": 1462,
+      "time": 0.16
+    },
+    {
+      "rank": 718,
+      "repo": "@jsii_check-node",
+      "loc": 384,
+      "rate": 1448,
+      "time": 0.27
+    },
+    {
+      "rank": 719,
+      "repo": "create-hmac",
+      "loc": 179,
+      "rate": 1439,
+      "time": 0.12
+    },
+    {
+      "rank": 720,
+      "repo": "node-readable-to-web-read...",
+      "loc": 329,
+      "rate": 1385,
+      "time": 0.24
+    },
+    {
+      "rank": 721,
+      "repo": "eslint-import-resolver-node",
+      "loc": 157,
+      "rate": 1336,
+      "time": 0.12
+    },
+    {
+      "rank": 722,
+      "repo": "@smithy_util-defaults-mod...",
+      "loc": 344,
+      "rate": 1318,
+      "time": 0.26
+    },
+    {
+      "rank": 723,
+      "repo": "sniffio",
+      "loc": 470,
+      "rate": 1311,
+      "time": 0.36
+    },
+    {
+      "rank": 724,
+      "repo": "@types_node-cron",
+      "loc": 185,
+      "rate": 1288,
+      "time": 0.14
+    },
+    {
+      "rank": 725,
+      "repo": "core-util-is",
+      "loc": 151,
+      "rate": 1284,
+      "time": 0.12
+    },
+    {
+      "rank": 726,
+      "repo": "@types_node-polyglot",
+      "loc": 170,
+      "rate": 1221,
+      "time": 0.14
+    },
+    {
+      "rank": 727,
+      "repo": "@node-llama-cpp_linux-x64",
+      "loc": 51,
+      "rate": 1199,
+      "time": 0.04
+    },
+    {
+      "rank": 728,
+      "repo": "@types_analytics-node",
+      "loc": 180,
+      "rate": 1169,
+      "time": 0.15
+    },
+    {
+      "rank": 729,
+      "repo": "@smithy_hash-stream-node",
+      "loc": 283,
+      "rate": 1163,
+      "time": 0.24
+    },
+    {
+      "rank": 730,
+      "repo": "@smithy_eventstream-serde...",
+      "loc": 280,
+      "rate": 1127,
+      "time": 0.25
+    },
+    {
+      "rank": 731,
+      "repo": "@types_node-uuid",
+      "loc": 158,
+      "rate": 1125,
+      "time": 0.14
+    },
+    {
+      "rank": 732,
+      "repo": "prosemirror-trailing-node",
+      "loc": 150,
+      "rate": 1051,
+      "time": 0.14
+    },
+    {
+      "rank": 733,
+      "repo": "syn",
+      "loc": 63709,
+      "rate": 1050,
+      "time": 60.68
+    },
+    {
+      "rank": 734,
+      "repo": "annotated-doc",
+      "loc": 258,
+      "rate": 1012,
+      "time": 0.25
+    },
+    {
+      "rank": 735,
+      "repo": "@protobufjs_aspromise",
+      "loc": 233,
+      "rate": 1008,
+      "time": 0.23
+    },
+    {
+      "rank": 736,
+      "repo": "dom-walk",
+      "loc": 108,
+      "rate": 909,
+      "time": 0.12
+    },
+    {
+      "rank": 737,
+      "repo": "node-range",
+      "loc": 103,
+      "rate": 908,
+      "time": 0.11
+    },
+    {
+      "rank": 738,
+      "repo": "@types_node-int64",
+      "loc": 125,
+      "rate": 893,
+      "time": 0.14
+    },
+    {
+      "rank": 739,
+      "repo": "@types_webpack-node-exter...",
+      "loc": 117,
+      "rate": 846,
+      "time": 0.14
+    },
+    {
+      "rank": 740,
+      "repo": "@univerjs_rpc-node",
+      "loc": 169,
+      "rate": 824,
+      "time": 0.21
+    },
+    {
+      "rank": 741,
+      "repo": "@smithy_hash-node",
+      "loc": 185,
+      "rate": 823,
+      "time": 0.22
+    },
+    {
+      "rank": 742,
+      "repo": "node-api-version",
+      "loc": 179,
+      "rate": 804,
+      "time": 0.22
+    },
+    {
+      "rank": 743,
+      "repo": "certifi",
+      "loc": 190,
+      "rate": 786,
+      "time": 0.24
+    },
+    {
+      "rank": 744,
+      "repo": "@improved_node",
+      "loc": 284,
+      "rate": 768,
+      "time": 0.37
+    },
+    {
+      "rank": 745,
+      "repo": "please-upgrade-node",
+      "loc": 160,
+      "rate": 767,
+      "time": 0.21
+    },
+    {
+      "rank": 746,
+      "repo": "@npmcli_node-gyp",
+      "loc": 83,
+      "rate": 756,
+      "time": 0.11
+    },
+    {
+      "rank": 747,
+      "repo": "node-fingerprint",
+      "loc": 85,
+      "rate": 722,
+      "time": 0.12
+    },
+    {
+      "rank": 748,
+      "repo": "jcl-assess",
+      "loc": 1749,
+      "rate": 647,
+      "time": 2.7
+    },
+    {
+      "rank": 749,
+      "repo": "is-reference",
+      "loc": 171,
+      "rate": 642,
+      "time": 0.27
+    },
+    {
+      "rank": 750,
+      "repo": "@rspack_binding",
+      "loc": 131,
+      "rate": 628,
+      "time": 0.21
+    },
+    {
+      "rank": 751,
+      "repo": "@node-rs_helper",
+      "loc": 131,
+      "rate": 596,
+      "time": 0.22
+    },
+    {
+      "rank": 752,
+      "repo": "@apollo_utils.createhash",
+      "loc": 81,
+      "rate": 566,
+      "time": 0.14
+    },
+    {
+      "rank": 753,
+      "repo": "COBOL-Guide",
+      "loc": 81,
+      "rate": 540,
+      "time": 0.15
+    },
+    {
+      "rank": 754,
+      "repo": "@types_node-gzip",
+      "loc": 64,
+      "rate": 494,
+      "time": 0.13
+    },
+    {
+      "rank": 755,
+      "repo": "fs-constants",
+      "loc": 51,
+      "rate": 489,
+      "time": 0.1
+    },
+    {
+      "rank": 756,
+      "repo": "fake_cobol_repo",
+      "loc": 83,
+      "rate": 488,
+      "time": 0.17
+    },
+    {
+      "rank": 757,
+      "repo": "@nrwl_node",
+      "loc": 98,
+      "rate": 482,
+      "time": 0.2
+    },
+    {
+      "rank": 758,
+      "repo": "@apollo_utils.isnodelike",
+      "loc": 52,
+      "rate": 405,
+      "time": 0.13
+    },
+    {
+      "rank": 759,
+      "repo": "dprint-node",
+      "loc": 80,
+      "rate": 399,
+      "time": 0.2
+    },
+    {
+      "rank": 760,
+      "repo": "ziglings",
+      "loc": 9,
+      "rate": 336,
+      "time": 0.03
+    },
+    {
+      "rank": 761,
+      "repo": "capy",
+      "loc": 19032,
+      "rate": 314,
+      "time": 60.61
+    },
+    {
+      "rank": 762,
+      "repo": "reddit_data",
+      "loc": 1131,
+      "rate": 122,
+      "time": 9.27
+    },
+    {
+      "rank": 763,
+      "repo": "db2_custom_runstats_sqlpl",
+      "loc": 3,
+      "rate": 110,
+      "time": 0.03
+    },
+    {
+      "rank": 764,
+      "repo": "nim",
+      "loc": 4,
+      "rate": 2,
+      "time": 2.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "floor_seconds": 0.12,
+  "floor_sample_n": 76,
+  "floor_sample_loc_max": 283,
+  "knee_loc": 3199.868166219999,
+  "power_p": 0.9892522804104888,
+  "power_C": 4.0899814376336226e-05,
+  "power_r2": 0.8903366340352419,
+  "power_fit_n": 282,
+  "power_fit_loc_min": 51310,
+  "power_fit_loc_max": 29185556,
+  "power_fit_threshold": 50000,
+  "reference_p": 1.001593092107462,
+  "reference_n": 191,
+  "reference_loc_min": 136340,
+  "total_repos": 764
+}
